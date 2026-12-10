@@ -1,7 +1,7 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#19271E">
@@ -419,6 +419,7 @@ footer a{text-decoration:none}
 </head>
 
 <body>
+<div id="demo-banner" style="position:sticky;top:0;z-index:9999;background:#fff3cd;color:#664d03;padding:10px 16px;text-align:center;font:600 14px/1.4 system-ui,sans-serif;border-bottom:1px solid #ffda6a;">DEMO ONLY: design preview, not the official website. No payments are accepted here.</div>
 <div class="sample-banner" data-i18n="sample">SAMPLE DESIGN · UNOFFICIAL DEMO</div>
 
 <header>
@@ -684,7 +685,7 @@ footer a{text-decoration:none}
      <div class="qr-placeholder" role="img" aria-label="Demonstration QR placeholder, not a payment QR"></div>
      <strong id="accountNameDisplay">Kondis Point Kiulu</strong>
      <div class="account-number">
-      <span id="accountNumberDisplay">0000 0000 0000</span>
+      <span id="accountNumberDisplay">[Demo account number]</span>
       <button class="copy-btn" onclick="copyAccount()" data-i18n="copy">COPY</button>
      </div>
      <p class="small" data-i18n="placeholderPayment">Demo only — placeholder payment details</p>
@@ -722,7 +723,7 @@ footer a{text-decoration:none}
   <div id="step2Footer" hidden>
    <div style="display:flex;gap:9px">
     <button class="btn btn-light" onclick="backToDetails()" data-i18n="back">← Back</button>
-    <button class="btn btn-primary" id="generateBtn" style="flex:1" onclick="generateVoucher()" data-i18n="generateVoucher">Generate Official Booking Voucher</button>
+    <button class="btn btn-primary" id="generateBtn" style="flex:1" onclick="generateVoucher()" data-i18n="generateVoucher">Generate Demo Booking Voucher</button>
    </div>
   </div>
  </div>
@@ -756,7 +757,7 @@ const WHATSAPP_NUMBER = '60138506188';
 const DEPOSIT = 100;
 const BOOKING_MODE = 'INSTANT_100'; // 'INSTANT_100' or 'HOLD_2HR'
 const ACCOUNT_NAME = 'Kondis Point Kiulu';
-const ACCOUNT_NUMBER = '0000 0000 0000'; // DEMO PLACEHOLDER
+const ACCOUNT_NUMBER = '[Demo account number]'; // DEMO PLACEHOLDER
 const HALAL_CLAIM = true;
 const MAPS_QUERY = 'Kampung Kondis, Kiulu, 89250 Tamparuli, Sabah';
 
@@ -817,7 +818,7 @@ en:{
  uploadDesc:'Image files only: JPG, PNG or WebP.',remove:'Remove Image',
  whatsappHelp:'Want to check chalet or rafting availability before transferring? <a href="#" onclick="chatAvailability(event)">Chat with us on WhatsApp</a>',
  slipReminder:"WhatsApp can't attach images automatically. After tapping Send, please attach your payment slip screenshot in the chat.",
- back:'← Back',generateVoucher:'Generate Official Booking Voucher',
+ back:'← Back',generateVoucher:'Generate Demo Booking Voucher',
  confirmed:'BOOKING SUMMARY',voucherTitle:'Your Booking Voucher',
  voucherDesc:'Keep this voucher for your arrival. This is a demonstration booking confirmation.',
  savePNG:'Save Voucher (PNG)',shareVoucher:'Share Voucher',
@@ -928,7 +929,7 @@ ms:{
  uploadDesc:'Fail imej sahaja: JPG, PNG atau WebP.',remove:'Buang Imej',
  whatsappHelp:'Ingin menyemak ketersediaan chalet atau arung jeram sebelum pindahan? <a href="#" onclick="chatAvailability(event)">Hubungi kami melalui WhatsApp</a>',
  slipReminder:'WhatsApp tidak boleh melampirkan imej secara automatik. Selepas menekan Hantar, sila lampirkan tangkapan skrin resit pembayaran dalam sembang.',
- back:'← Kembali',generateVoucher:'Jana Baucar Tempahan Rasmi',
+ back:'← Kembali',generateVoucher:'Jana Baucar Tempahan Demo',
  confirmed:'RINGKASAN TEMPAHAN',voucherTitle:'Baucar Tempahan Anda',
  voucherDesc:'Simpan baucar ini untuk ketibaan anda. Ini ialah pengesahan tempahan demo.',
  savePNG:'Simpan Baucar (PNG)',shareVoucher:'Kongsi Baucar',
