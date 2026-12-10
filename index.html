@@ -1,0 +1,1868 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#19271E">
+<meta name="description" content="Discover Kondis Point Kiulu. Riverside chalets, family villas and group stays in Kiulu, Sabah.">
+<title>Kondis Point Kiulu | Riverside Stays</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500,20,1;9..144,600,20,1;9..144,700,20,1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --cream:#F7F6F0;
+ --ink:#19271E;
+ --green:#2B6E4E;
+ --green-dark:#1D5038;
+ --gold:#C4843D;
+ --muted:#718074;
+ --white:#fff;
+ --line:#e5e7df;
+ --soft:#edf2e9;
+ --shadow:0 15px 45px rgba(25,39,30,.09);
+ --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+ margin:0;background:var(--cream);color:var(--ink);
+ font-family:'Plus Jakarta Sans',sans-serif;
+ font-size:14px;line-height:1.65;
+ overflow-x:hidden;
+}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+ outline:3px solid var(--gold);outline-offset:3px
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;line-height:1.15;margin:0}
+p{margin:0 0 14px}
+.container{width:min(1160px,calc(100% - 40px));margin:auto}
+.section{padding:85px 0}
+.eyebrow{
+ color:var(--green);font-size:11px;font-weight:800;
+ letter-spacing:2px;text-transform:uppercase;
+ display:flex;align-items:center;gap:9px
+}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}
+.section-heading{font-size:clamp(32px,5vw,49px);margin:12px 0}
+.section-intro{max-width:560px;color:var(--muted);margin-bottom:35px}
+.btn{
+ border:0;border-radius:50px;padding:14px 23px;
+ min-height:48px;font-weight:800;display:inline-flex;
+ align-items:center;justify-content:center;gap:9px;
+ text-decoration:none;transition:.2s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--green);color:white}
+.btn-primary:hover{background:var(--green-dark)}
+.btn-gold{background:var(--gold);color:white}
+.btn-light{background:white;color:var(--ink);border:1px solid var(--line)}
+.btn-outline{background:transparent;border:1px solid var(--green);color:var(--green)}
+.btn-block{width:100%}
+.small{font-size:11px;color:var(--muted)}
+.sample-banner{
+ position:relative;z-index:20;text-align:center;
+ padding:7px 12px;background:var(--ink);color:#fff;
+ font-size:10px;letter-spacing:1.5px;font-weight:800;
+ text-transform:uppercase
+}
+header{
+ position:sticky;top:0;z-index:15;background:rgba(247,246,240,.96);
+ backdrop-filter:blur(14px);border-bottom:1px solid rgba(25,39,30,.07)
+}
+.nav{
+ height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px
+}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{
+ width:43px;height:43px;border-radius:50%;background:var(--green);
+ color:white;display:grid;place-items:center
+}
+.brand-name{font-family:'Fraunces',serif;font-size:18px;font-weight:700;line-height:1.1}
+.brand-sub{font-size:9px;letter-spacing:1.5px;color:var(--muted);font-weight:800}
+.nav-right{display:flex;align-items:center;gap:16px}
+.lang-switch{display:flex;gap:3px;background:#e9ece4;border-radius:30px;padding:4px}
+.lang-switch button{
+ border:0;background:transparent;border-radius:25px;
+ padding:7px 10px;font-size:11px;font-weight:800;color:var(--muted);
+ min-width:38px;min-height:35px
+}
+.lang-switch button.active{background:var(--green);color:white}
+.nav-book{padding:11px 18px;min-height:42px;font-size:12px}
+.hero{
+ min-height:650px;position:relative;display:flex;align-items:center;
+ background:linear-gradient(90deg,rgba(12,30,20,.82),rgba(12,30,20,.34),rgba(12,30,20,.08)),
+ url('https://images.unsplash.com/photo-1587061949409-02df41d5e562?auto=format&fit=crop&w=1600&q=85') center 55%/cover;
+ color:white
+}
+.hero:after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(0deg,rgba(10,28,18,.5),transparent 50%)
+}
+.hero-content{position:relative;z-index:1;padding:90px 0 125px}
+.hero-badge{
+ display:inline-flex;gap:8px;align-items:center;
+ border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);
+ backdrop-filter:blur(8px);padding:9px 15px;border-radius:40px;
+ font-size:10px;letter-spacing:1.4px;font-weight:800;text-transform:uppercase
+}
+.hero h1{font-size:clamp(46px,7.5vw,82px);max-width:750px;margin:25px 0 17px}
+.hero h1 em{color:#e6bc83;font-style:normal}
+.hero-description{max-width:480px;color:rgba(255,255,255,.85);font-size:15px}
+.quick-search{
+ position:relative;z-index:2;margin-top:-75px;
+ background:white;padding:23px;border-radius:20px;
+ box-shadow:var(--shadow);display:grid;
+ grid-template-columns:1.25fr 1.25fr .8fr .8fr auto;
+ gap:13px;align-items:end
+}
+.field label,.form-label{
+ display:block;font-size:11px;font-weight:800;margin-bottom:7px;color:var(--ink)
+}
+.field input,.field select,.form-control{
+ width:100%;height:47px;padding:0 12px;border:1px solid var(--line);
+ border-radius:10px;background:#fff;color:var(--ink);min-width:0
+}
+.quick-search .btn{height:47px;white-space:nowrap}
+.facility-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:16px
+}
+.facility{
+ background:white;border-radius:18px;padding:23px;
+ display:flex;align-items:center;gap:17px;box-shadow:0 5px 20px rgba(25,39,30,.035)
+}
+.icon-box{
+ width:49px;height:49px;flex-shrink:0;border-radius:15px;
+ display:grid;place-items:center;background:var(--soft);color:var(--green)
+}
+.icon-box svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.7}
+.facility h3{font-family:inherit;font-size:13px;font-weight:800}
+.stay-tabs{display:flex;flex-wrap:wrap;gap:9px;margin:28px 0}
+.tab{
+ background:transparent;border:1px solid #d9ded5;border-radius:40px;
+ padding:11px 17px;font-size:11px;font-weight:800;color:var(--muted);min-height:44px
+}
+.tab[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}
+.stay-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:23px}
+.stay-card{
+ background:white;border-radius:var(--radius);overflow:hidden;
+ box-shadow:var(--shadow);display:flex;flex-direction:column;
+ transition:.25s
+}
+.stay-card:hover{transform:translateY(-4px)}
+.stay-image{height:245px;position:relative;background:linear-gradient(135deg,#2b6e4e,#b2c4a0);overflow:hidden}
+.stay-image img{width:100%;height:100%;object-fit:cover}
+.stay-tag{
+ position:absolute;top:16px;left:16px;background:rgba(25,39,30,.83);
+ color:white;padding:7px 12px;border-radius:30px;font-size:10px;font-weight:800
+}
+.stay-body{padding:24px;display:flex;flex-direction:column;flex:1}
+.stay-body h3{font-size:25px;margin-bottom:10px}
+.capacity{color:var(--green);font-size:11px;font-weight:800;margin-bottom:13px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0 22px}
+.feature{font-size:11px;color:var(--muted);display:flex;gap:7px}
+.feature:before{content:"✓";color:var(--green);font-weight:900}
+.price-row{
+ margin-top:auto;padding-top:18px;border-top:1px solid var(--line);
+ display:flex;align-items:center;justify-content:space-between;gap:12px
+}
+.price{font-family:'Fraunces',serif;font-size:29px;font-weight:700;color:var(--green)}
+.price small{font:10px 'Plus Jakarta Sans',sans-serif;color:var(--muted)}
+.rules-section{background:#e9eee5}
+.rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.rules-card{background:white;border-radius:24px;padding:32px;box-shadow:var(--shadow)}
+.rule-item{display:flex;gap:13px;padding:13px 0;border-bottom:1px solid var(--line)}
+.rule-item:last-child{border:0}
+.rule-icon{color:var(--green);font-size:18px}
+.rule-item strong{font-size:12px;display:block}
+.rule-item p{font-size:11px;color:var(--muted);margin:3px 0 0}
+.rules-image{height:420px;border-radius:24px;overflow:hidden;background:linear-gradient(140deg,#285d40,#a4b98c)}
+.rules-image img{width:100%;height:100%;object-fit:cover}
+.adventure{
+ display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center
+}
+.adventure-image{height:400px;border-radius:25px;overflow:hidden;background:linear-gradient(135deg,#2b6e4e,#d5bd88)}
+.adventure-image img{width:100%;height:100%;object-fit:cover}
+.map-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}
+.map-actions a{font-size:11px}
+footer{background:var(--ink);color:white;padding:48px 0 25px}
+.footer-inner{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+footer p,footer a{color:#c2cec4;font-size:11px}
+footer a{text-decoration:none}
+.footer-bottom{border-top:1px solid #35463b;margin-top:30px;padding-top:20px}
+.reveal{opacity:0;transform:translateY(20px);transition:.65s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+/* DRAWER */
+.drawer-backdrop{
+ position:fixed;inset:0;background:rgba(10,20,14,.58);
+ z-index:40;opacity:0;visibility:hidden;transition:.25s
+}
+.drawer-backdrop.open{opacity:1;visibility:visible}
+.booking-drawer{
+ position:fixed;z-index:41;right:0;top:0;height:100dvh;width:min(600px,100%);
+ background:var(--cream);display:flex;flex-direction:column;
+ transform:translateX(105%);transition:transform .3s ease;
+ box-shadow:-15px 0 60px rgba(0,0,0,.15)
+}
+.booking-drawer.open{transform:translateX(0)}
+.drawer-header{
+ padding:20px 25px;background:white;border-bottom:1px solid var(--line);
+ display:flex;justify-content:space-between;align-items:center;gap:15px
+}
+.drawer-header h2{font-size:23px}
+.close-btn{
+ width:43px;height:43px;border-radius:50%;border:0;
+ background:var(--soft);font-size:22px;color:var(--ink)
+}
+.drawer-scroll{overflow:auto;flex:1;padding:22px 25px 30px}
+.drawer-footer{
+ padding:15px 25px;background:white;border-top:1px solid var(--line);
+ box-shadow:0 -5px 20px rgba(0,0,0,.04)
+}
+.steps{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.step-dot{
+ width:28px;height:28px;border-radius:50%;display:grid;place-items:center;
+ background:#e6eae3;color:var(--muted);font-size:11px;font-weight:800
+}
+.step-dot.active,.step-dot.done{background:var(--green);color:white}
+.step-line{height:2px;background:var(--line);flex:1}
+.drawer-section{margin-bottom:23px}
+.drawer-section h3{font-size:19px;margin-bottom:13px}
+.drawer-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-group{min-width:0;margin-bottom:13px}
+.form-group.full{grid-column:1/-1}
+.form-group label{font-size:11px;font-weight:800;display:block;margin-bottom:6px}
+.form-group input,.form-group select,.form-group textarea{
+ width:100%;min-height:46px;border:1px solid var(--line);border-radius:10px;
+ padding:10px 12px;background:white;color:var(--ink)
+}
+.form-group textarea{resize:vertical;min-height:85px}
+.form-group .error{font-size:10px;color:#b33a30;margin-top:4px;display:block}
+.counter{
+ display:flex;align-items:center;justify-content:space-between;
+ background:white;border:1px solid var(--line);border-radius:12px;padding:7px 10px
+}
+.counter button{
+ width:36px;height:36px;border-radius:50%;border:0;background:var(--soft);
+ color:var(--green);font-weight:900;font-size:18px
+}
+.counter strong{font-size:14px}
+.addon-card{
+ display:flex;gap:10px;align-items:flex-start;padding:14px;
+ background:white;border:1px solid var(--line);border-radius:13px;margin-bottom:9px
+}
+.addon-card input{width:18px;height:18px;accent-color:var(--green);margin-top:3px}
+.addon-info{flex:1;min-width:0}
+.addon-info strong{font-size:11px;display:block}
+.addon-info small{font-size:10px;color:var(--muted)}
+.addon-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pax-control{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:10px}
+.pax-control input{width:54px;height:32px;border:1px solid var(--line);border-radius:7px;padding:4px}
+.rate-card{
+ padding:15px;border:1px solid var(--line);border-radius:13px;
+ background:white;margin-bottom:10px;display:flex;gap:11px;align-items:flex-start
+}
+.rate-card input{accent-color:var(--green);margin-top:4px}
+.rate-card strong{font-size:12px}
+.rate-card p{font-size:10px;color:var(--muted);margin:4px 0 0}
+.rate-card.selected{border-color:var(--green);background:#f3f8f1}
+.price-summary{
+ background:#edf2e9;border-radius:15px;padding:15px;margin-top:17px
+}
+.summary-row{display:flex;justify-content:space-between;gap:12px;font-size:11px;padding:4px 0}
+.summary-row.total{
+ border-top:1px solid #d5dfd2;margin-top:8px;padding-top:12px;
+ font-weight:900;font-size:14px
+}
+.summary-row.deposit{color:var(--green);font-weight:800}
+.voucher-pill{
+ display:none;background:#fff4e6;border:1px solid #eed3a8;
+ color:#79501e;padding:10px 13px;border-radius:10px;
+ font-size:10px;font-weight:800;margin-bottom:17px;cursor:pointer
+}
+.payment-card{
+ background:white;border-radius:18px;padding:20px;
+ border:1px solid var(--line);text-align:center
+}
+.qr-placeholder{
+ width:170px;height:170px;margin:10px auto 17px;
+ border:8px solid #fff;outline:1px solid var(--line);
+ background-color:white;
+ background-image:repeating-conic-gradient(#19271e 0 25%,white 0 50%);
+ background-size:13px 13px;
+ position:relative
+}
+.qr-placeholder:after{
+ content:"DEMO";position:absolute;inset:55px 35px;
+ background:white;display:grid;place-items:center;
+ font-size:15px;font-weight:900;letter-spacing:2px
+}
+.account-number{
+ display:flex;justify-content:center;align-items:center;gap:10px;
+ margin:9px 0;font-weight:900;letter-spacing:1px
+}
+.copy-btn{border:0;border-radius:20px;background:var(--soft);color:var(--green);padding:8px 13px;font-size:10px;font-weight:800}
+.notice{
+ background:#fff4e6;border:1px solid #efd8b6;border-radius:12px;
+ padding:13px;font-size:11px;margin:15px 0
+}
+.upload-box{
+ border:2px dashed #b7c6b4;border-radius:15px;padding:20px;
+ text-align:center;background:white
+}
+.upload-box input{width:100%;font-size:11px;margin-top:10px}
+.preview-img{max-width:100%;max-height:180px;border-radius:10px;margin:13px auto}
+.upload-error{font-size:10px;color:#b33a30;margin-top:8px}
+.timer-box{background:#edf2e9;padding:13px;border-radius:12px;margin:14px 0;text-align:center}
+.timer{font-family:'Fraunces',serif;font-size:27px;color:var(--green)}
+.whatsapp-note{text-align:center;font-size:10px;color:var(--muted);margin:13px 0}
+.whatsapp-note a{color:var(--green);font-weight:800}
+.demo-note{text-align:center;font-size:10px;color:var(--muted);margin-top:8px}
+/* MODALS */
+.modal-backdrop{
+ position:fixed;inset:0;z-index:60;background:rgba(10,20,14,.72);
+ display:none;align-items:center;justify-content:center;padding:15px
+}
+.modal-backdrop.open{display:flex}
+.modal{
+ background:var(--cream);width:min(560px,100%);max-height:90dvh;
+ overflow:auto;border-radius:22px;padding:25px;position:relative
+}
+.modal h2{font-size:30px;margin:12px 0}
+.voucher-paper{
+ background:white;border:1px solid var(--line);border-radius:15px;
+ padding:22px;margin:18px 0
+}
+.voucher-paper h3{font-size:22px}
+.voucher-id{
+ display:inline-block;background:var(--soft);padding:6px 11px;
+ border-radius:6px;font-size:11px;font-weight:900;margin:10px 0
+}
+.voucher-row{
+ display:flex;justify-content:space-between;gap:12px;
+ padding:7px 0;border-bottom:1px solid var(--line);font-size:11px
+}
+.voucher-row:last-child{border:0}
+.voucher-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.toast{
+ position:fixed;z-index:100;bottom:25px;left:50%;
+ transform:translate(-50%,30px);background:var(--ink);color:white;
+ padding:12px 20px;border-radius:40px;font-size:11px;font-weight:700;
+ opacity:0;pointer-events:none;transition:.25s;max-width:90%;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.empty-state{padding:40px;text-align:center;color:var(--muted)}
+@media(max-width:850px){
+ .quick-search{grid-template-columns:1fr 1fr}
+ .quick-search .btn{grid-column:1/-1}
+ .facility-grid{grid-template-columns:repeat(2,1fr)}
+ .rules-grid,.adventure{grid-template-columns:1fr}
+ .rules-image{height:300px}
+}
+@media(max-width:600px){
+ .container{width:calc(100% - 30px)}
+ .section{padding:60px 0}
+ .nav{height:65px}
+ .brand-name{font-size:15px}
+ .brand-mark{width:37px;height:37px}
+ .nav-book{display:none}
+ .nav-right{gap:7px}
+ .hero{min-height:570px;background-position:58% center}
+ .hero-content{padding:75px 0 110px}
+ .hero h1{font-size:52px}
+ .hero-description{font-size:13px}
+ .quick-search{margin-top:-65px;padding:16px;gap:10px}
+ .quick-search .field label{font-size:10px}
+ .quick-search input{font-size:12px}
+ .facility-grid{grid-template-columns:1fr 1fr;gap:9px}
+ .facility{padding:14px;gap:9px;align-items:flex-start}
+ .facility h3{font-size:10px;line-height:1.4}
+ .icon-box{width:38px;height:38px;border-radius:11px}
+ .icon-box svg{width:21px;height:21px}
+ .stay-grid{grid-template-columns:1fr}
+ .stay-image{height:220px}
+ .stay-body{padding:19px}
+ .stay-body h3{font-size:23px}
+ .rules-card{padding:22px}
+ .adventure-image{height:270px}
+ .booking-drawer{
+  top:auto;bottom:0;height:94dvh;width:100%;
+  border-radius:22px 22px 0 0;transform:translateY(105%)
+ }
+ .booking-drawer.open{transform:translateY(0)}
+ .drawer-header{padding:14px 18px}
+ .drawer-scroll{padding:18px 17px 25px}
+ .drawer-footer{padding:12px 17px calc(12px + env(safe-area-inset-bottom))}
+ .drawer-grid{gap:9px}
+ .modal{padding:19px}
+ .voucher-actions{grid-template-columns:1fr}
+}
+@media(max-width:370px){
+ .lang-switch button{padding:6px 7px;min-width:32px}
+ .brand-sub{font-size:8px}
+ .hero h1{font-size:45px}
+ .facility{display:block}
+ .icon-box{margin-bottom:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+
+<body>
+<div class="sample-banner" data-i18n="sample">SAMPLE DESIGN · UNOFFICIAL DEMO</div>
+
+<header>
+ <div class="container nav">
+  <a href="#" class="brand" aria-label="Kondis Point Kiulu home">
+   <div class="brand-mark">
+    <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+     <path d="M4 20Q12 2 20 20M7 20Q12 9 17 20M12 3V21M4 16H20"/>
+    </svg>
+   </div>
+   <div>
+    <div class="brand-name">Kondis Point</div>
+    <div class="brand-sub">KIULU · SABAH</div>
+   </div>
+  </a>
+  <div class="nav-right">
+   <div class="lang-switch" aria-label="Language selector">
+    <button class="active" data-lang="en">EN</button>
+    <button data-lang="ms">BM</button>
+    <button data-lang="zh">中文</button>
+   </div>
+   <button class="btn btn-primary nav-book" onclick="openDrawer()" data-i18n="bookNow">Book Now</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="container hero-content">
+  <div class="hero-badge">✦ <span data-i18n="heroBadge">KIULU VALLEY · 50 MINS FROM KK</span></div>
+  <h1 data-i18n="heroTitle">Find Your<br><em>River Escape.</em></h1>
+  <p class="hero-description" data-i18n="heroDesc">Slow down, breathe in the rainforest air and discover riverside living in the heart of Kiulu, Sabah.</p>
+  <a href="#stays" class="btn btn-gold" style="margin-top:16px" data-i18n="explore">Explore Our Stays ↓</a>
+ </div>
+</section>
+
+<div class="container">
+ <form class="quick-search" id="quickSearch">
+  <div class="field">
+   <label for="quickIn" data-i18n="checkin">Check-In Date</label>
+   <input type="date" id="quickIn" required>
+  </div>
+  <div class="field">
+   <label for="quickOut" data-i18n="checkout">Check-Out Date</label>
+   <input type="date" id="quickOut" required>
+  </div>
+  <div class="field">
+   <label for="quickAdults" data-i18n="adults">Adults</label>
+   <select id="quickAdults">
+    <option value="1">1</option><option value="2" selected>2</option>
+    <option value="3">3</option><option value="4">4</option>
+    <option value="5">5</option><option value="6">6</option>
+    <option value="7">7</option><option value="8">8</option>
+   </select>
+  </div>
+  <div class="field">
+   <label for="quickChildren" data-i18n="children">Children</label>
+   <select id="quickChildren">
+    <option value="0" selected>0</option>
+    <option value="1">1</option><option value="2">2</option>
+    <option value="3">3</option><option value="4">4</option>
+    <option value="5">5</option><option value="6">6</option>
+   </select>
+  </div>
+  <button class="btn btn-primary" type="submit" data-i18n="checkChalets">Check Chalets →</button>
+ </form>
+</div>
+
+<section class="section">
+ <div class="container">
+  <div class="eyebrow reveal" data-i18n="experience">THE KIULU EXPERIENCE</div>
+  <h2 class="section-heading reveal" data-i18n="facilitiesTitle">Nature at your doorstep.</h2>
+  <p class="section-intro reveal" data-i18n="facilitiesDesc">A refreshing riverside retreat with everything you need for a memorable kampung escape.</p>
+
+  <div class="facility-grid">
+   <div class="facility reveal"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M3 17c3-4 5 4 9 0s6 4 9 0M3 12c3-4 5 4 9 0s6 4 9 0M12 3v5m-3-2 3 2 3-2"/></svg></div><h3 data-i18n="f1">Private Kiulu River Access</h3></div>
+   <div class="facility reveal"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="m3 16 6-9 5 5 3-4 4 8H3ZM7 19h10M10 4l2-2 2 2"/></svg></div><h3 data-i18n="f2">White-Water Rafting & ATV Base</h3></div>
+   <div class="facility reveal"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-6 8 6v11M8 20v-6h8v6M3 20h18M8 10h.01M16 10h.01"/></svg></div><h3 data-i18n="f3">Halal Kampung Kitchen & BBQ</h3></div>
+   <div class="facility reveal"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M8 20v-6h8v6M3 9h18"/></svg></div><h3 data-i18n="f4">Free Gated Parking</h3></div>
+   <div class="facility reveal"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0-6 6v2h12V9a6 6 0 0 0-6-6ZM4 13h16v7H4zM8 16h8"/></svg></div><h3 data-i18n="f5">Surau & Event Hall</h3></div>
+   <div class="facility reveal"><div class="icon-box"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 17h20M5 7l3 10m3-10 3 10m3-10 3 10M2 7l3-4m17 4-3-4"/></svg></div><h3 data-i18n="f6">Suspension Bridge Scenic Walk</h3></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="stays">
+ <div class="container">
+  <div class="eyebrow reveal" data-i18n="accommodation">ACCOMMODATION</div>
+  <h2 class="section-heading reveal" data-i18n="stayTitle">Your own corner of Kiulu.</h2>
+  <p class="section-intro reveal" data-i18n="stayDesc">From intimate river escapes to spacious group retreats, find the stay that brings everyone together.</p>
+
+  <div class="stay-tabs" role="tablist" aria-label="Stay categories">
+   <button class="tab" role="tab" aria-selected="true" data-filter="all" data-i18n="allStays">All Stays</button>
+   <button class="tab" role="tab" aria-selected="false" data-filter="couple" data-i18n="coupleTab">Couple Bamboo Chalets</button>
+   <button class="tab" role="tab" aria-selected="false" data-filter="family" data-i18n="familyTab">Family River Villas</button>
+   <button class="tab" role="tab" aria-selected="false" data-filter="group" data-i18n="groupTab">Group Longhouse</button>
+  </div>
+  <div class="stay-grid" id="stayGrid"></div>
+ </div>
+</section>
+
+<section class="section rules-section">
+ <div class="container rules-grid">
+  <div>
+   <div class="eyebrow reveal" data-i18n="goodToKnow">GOOD TO KNOW</div>
+   <h2 class="section-heading reveal" data-i18n="rulesTitle">A few things before you arrive.</h2>
+   <p class="section-intro reveal" data-i18n="rulesDesc">Everything you need to know for a comfortable and smooth stay at Kondis Point.</p>
+   <div class="rules-card reveal">
+    <div class="rule-item"><span class="rule-icon">◷</span><div><strong data-i18n="ruleTime">Check-In 2:00 PM · Check-Out 12:00 PM</strong><p data-i18n="ruleTimeDesc">Please plan your arrival and departure accordingly.</p></div></div>
+    <div class="rule-item"><span class="rule-icon">◇</span><div><strong data-i18n="ruleDeposit">RM 100 refundable security deposit</strong><p data-i18n="ruleDepositDesc">Paid separately on arrival. Not included in online payment.</p></div></div>
+    <div class="rule-item halal-rule"><span class="rule-icon">✓</span><div><strong data-i18n="ruleHalal">Muslim-friendly grounds</strong><p data-i18n="ruleHalalDesc">No pork or alcohol.</p></div></div>
+    <div class="rule-item"><span class="rule-icon">⌁</span><div><strong data-i18n="ruleRoad">Scenic sealed road access</strong><p data-i18n="ruleRoadDesc">Via Tamparuli–Kiulu road, approximately 50 minutes from Kota Kinabalu.</p></div></div>
+   </div>
+   <div class="map-actions reveal">
+    <a class="btn btn-primary" id="mapsLink" target="_blank" rel="noopener" data-i18n="googleMaps">Open in Google Maps ↗</a>
+    <a class="btn btn-outline" id="wazeLink" target="_blank" rel="noopener" data-i18n="waze">Open in Waze ↗</a>
+   </div>
+  </div>
+  <div class="rules-image reveal">
+   <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1000&q=85" alt="Riverside accommodation surrounded by tropical greenery" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="container adventure">
+  <div class="adventure-image reveal">
+   <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=85" alt="Outdoor adventure and camping experience in nature" loading="lazy">
+  </div>
+  <div class="reveal">
+   <div class="eyebrow" data-i18n="beyondStay">BEYOND YOUR STAY</div>
+   <h2 class="section-heading" data-i18n="adventureTitle">A little more adventure.</h2>
+   <p data-i18n="adventureDesc">Make your Kiulu escape unforgettable with beginner-friendly river rafting, jungle ATV trails and relaxed riverside BBQ dinners.</p>
+   <button class="btn btn-primary" onclick="openDrawer()" data-i18n="exploreAddons">Explore Experiences →</button>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-inner">
+   <div>
+    <div class="brand-name" style="font-size:24px">Kondis Point Kiulu</div>
+    <p style="margin-top:10px" data-i18n="footerDesc">A riverside escape in the heart of Kiulu, Sabah.</p>
+   </div>
+   <div>
+    <p data-i18n="address">Kampung Kondis, Kiulu, 89250 Tamparuli, Sabah, Malaysia</p>
+    <p><a href="https://wa.me/60138506188" target="_blank" rel="noopener">WhatsApp +60 13-850 6188 ↗</a></p>
+   </div>
+  </div>
+  <div class="footer-bottom">
+   <p>Interactive Web Demo crafted by @_HSTUDIO24</p>
+   <p>© <span id="year"></span> Kondis Point Kiulu · <span data-i18n="unofficial">Unofficial demonstration only</span></p>
+  </div>
+ </div>
+</footer>
+
+<!-- BOOKING DRAWER -->
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="closeDrawer()"></div>
+<aside class="booking-drawer" id="bookingDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+ <div class="drawer-header">
+  <div>
+   <div class="eyebrow" data-i18n="reservation">RESERVATION</div>
+   <h2 id="drawerTitle" data-i18n="bookStay">Book Your Stay</h2>
+  </div>
+  <button class="close-btn" onclick="closeDrawer()" aria-label="Close booking drawer">×</button>
+ </div>
+
+ <div class="drawer-scroll" id="drawerScroll">
+  <button class="voucher-pill" id="savedVoucherBtn" onclick="reopenSavedVoucher()"></button>
+  <div class="steps">
+   <div class="step-dot active" id="stepDot1">1</div>
+   <div class="step-line"></div>
+   <div class="step-dot" id="stepDot2">2</div>
+  </div>
+
+  <div id="step1">
+   <div class="drawer-section">
+    <h3 data-i18n="chooseStay">Choose Your Stay</h3>
+    <div class="form-group">
+     <label for="bookingStay" data-i18n="selectChalet">Chalet / Accommodation</label>
+     <select id="bookingStay" class="form-control"></select>
+     <span class="error" id="stayError"></span>
+    </div>
+   </div>
+
+   <div class="drawer-section">
+    <h3 data-i18n="chooseRate">Choose Your Rate</h3>
+    <label class="rate-card selected" id="directCard">
+     <input type="radio" name="rate" value="direct" checked>
+     <div><strong data-i18n="directRate">Direct Saver · Best Price</strong><p data-i18n="directDesc">100% full payment. One free date reschedule if notified 7 days before check-in.</p></div>
+    </label>
+    <label class="rate-card" id="flexCard">
+     <input type="radio" name="rate" value="flex">
+     <div><strong data-i18n="flexRate">Instant Priority / Flexible (+15%)</strong><p data-i18n="flexDesc">Priority confirmation. Free date change or cancellation up to 48 hours before check-in.</p></div>
+    </label>
+   </div>
+
+   <div class="drawer-section">
+    <h3 data-i18n="yourDates">Your Dates & Guests</h3>
+    <div class="drawer-grid">
+     <div class="form-group"><label for="bookingIn" data-i18n="checkin">Check-In Date</label><input type="date" id="bookingIn"></div>
+     <div class="form-group"><label for="bookingOut" data-i18n="checkout">Check-Out Date</label><input type="date" id="bookingOut"></div>
+    </div>
+    <div class="small" id="nightLabel">1 night</div>
+    <div class="drawer-grid" style="margin-top:13px">
+     <div class="form-group">
+      <label data-i18n="adults">Adults</label>
+      <div class="counter"><button type="button" onclick="changeGuest('adults',-1)">−</button><strong id="adultCount">2</strong><button type="button" onclick="changeGuest('adults',1)">+</button></div>
+     </div>
+     <div class="form-group">
+      <label data-i18n="children">Children</label>
+      <div class="counter"><button type="button" onclick="changeGuest('children',-1)">−</button><strong id="childCount">0</strong><button type="button" onclick="changeGuest('children',1)">+</button></div>
+     </div>
+    </div>
+    <div class="small" id="capacityHint"></div>
+    <span class="error" id="dateError"></span>
+   </div>
+
+   <div class="drawer-section">
+    <h3 data-i18n="experiences">Enhance Your Stay</h3>
+    <div id="addonList"></div>
+   </div>
+
+   <div class="drawer-section">
+    <h3 data-i18n="guestDetails">Guest Details</h3>
+    <div class="form-group">
+     <label for="guestName"><span data-i18n="fullName">Guest Full Name</span> *</label>
+     <input id="guestName" type="text" autocomplete="name" maxlength="100" placeholder="Your full name">
+     <span class="error" id="nameError"></span>
+    </div>
+    <div class="form-group">
+     <label for="guestPhone"><span data-i18n="whatsappNumber">WhatsApp Number</span> *</label>
+     <input id="guestPhone" type="tel" autocomplete="tel" placeholder="+60 12-345 6789">
+     <span class="error" id="phoneError"></span>
+    </div>
+    <div class="form-group">
+     <label for="arrivalTime" data-i18n="arrivalTime">Estimated Arrival Time</label>
+     <select id="arrivalTime">
+      <option value="2:00 PM – 4:00 PM">2:00 PM – 4:00 PM</option>
+      <option value="4:00 PM – 6:00 PM">4:00 PM – 6:00 PM</option>
+      <option value="6:00 PM – 8:00 PM">6:00 PM – 8:00 PM</option>
+      <option value="After 8:00 PM">After 8:00 PM</option>
+     </select>
+    </div>
+    <div class="form-group">
+     <label for="guestNotes" data-i18n="notes">Special Requests / Notes</label>
+     <textarea id="guestNotes" placeholder="Any special requests?"></textarea>
+    </div>
+   </div>
+
+   <div class="price-summary" id="summary1"></div>
+   <span class="error" id="formError"></span>
+  </div>
+
+  <div id="step2" hidden>
+   <div class="drawer-section">
+    <h3 data-i18n="paymentTitle">Complete Your Payment</h3>
+    <p class="small" data-i18n="paymentDesc">Use the demo bank transfer details below. Always verify account information before making a real transfer.</p>
+    <div class="payment-card">
+     <div class="eyebrow" style="justify-content:center" data-i18n="duitnow">DUITNOW / BANK TRANSFER</div>
+     <div class="qr-placeholder" role="img" aria-label="Demonstration QR placeholder, not a payment QR"></div>
+     <strong id="accountNameDisplay">Kondis Point Kiulu</strong>
+     <div class="account-number">
+      <span id="accountNumberDisplay">0000 0000 0000</span>
+      <button class="copy-btn" onclick="copyAccount()" data-i18n="copy">COPY</button>
+     </div>
+     <p class="small" data-i18n="placeholderPayment">Demo only — placeholder payment details</p>
+    </div>
+    <div class="notice" data-i18n="fullPaymentNotice">100% full stay payment required to lock dates (no partial deposits).</div>
+    <div id="holdTimerBox" class="timer-box" hidden>
+     <div class="small" data-i18n="holdExpires">Your dates are held temporarily. Time remaining:</div>
+     <div class="timer" id="holdTimer">02:00:00</div>
+    </div>
+   </div>
+
+   <div class="drawer-section">
+    <h3 data-i18n="uploadSlip">Payment Slip Screenshot</h3>
+    <div class="upload-box">
+     <div style="font-size:27px">▧</div>
+     <strong data-i18n="uploadTitle">Upload your transfer screenshot</strong>
+     <p class="small" data-i18n="uploadDesc">Image files only: JPG, PNG or WebP.</p>
+     <input type="file" id="paymentSlip" accept="image/png,image/jpeg,image/webp">
+     <img id="slipPreview" class="preview-img" hidden alt="Payment slip preview">
+     <button class="btn btn-outline" id="removeSlip" type="button" hidden onclick="removeSlip()" data-i18n="remove">Remove Image</button>
+     <div class="upload-error" id="slipError"></div>
+    </div>
+   </div>
+
+   <div class="price-summary" id="summary2"></div>
+   <div class="whatsapp-note" data-i18n-html="whatsappHelp">Want to check chalet or rafting availability before transferring? <a href="#" onclick="chatAvailability(event)">Chat with us on WhatsApp</a></div>
+   <p class="small" style="text-align:center" data-i18n="slipReminder">WhatsApp can't attach images automatically. After tapping Send, please attach your payment slip screenshot in the chat.</p>
+  </div>
+ </div>
+
+ <div class="drawer-footer">
+  <div id="step1Footer">
+   <button class="btn btn-primary btn-block" onclick="continuePayment()" data-i18n="continuePayment">Continue to Payment →</button>
+  </div>
+  <div id="step2Footer" hidden>
+   <div style="display:flex;gap:9px">
+    <button class="btn btn-light" onclick="backToDetails()" data-i18n="back">← Back</button>
+    <button class="btn btn-primary" id="generateBtn" style="flex:1" onclick="generateVoucher()" data-i18n="generateVoucher">Generate Official Booking Voucher</button>
+   </div>
+  </div>
+ </div>
+</aside>
+
+<!-- VOUCHER MODAL -->
+<div class="modal-backdrop" id="voucherModal" role="dialog" aria-modal="true" aria-labelledby="voucherHeading">
+ <div class="modal">
+  <button class="close-btn" style="position:absolute;right:17px;top:17px" onclick="closeVoucher()" aria-label="Close voucher">×</button>
+  <div class="eyebrow" data-i18n="confirmed">BOOKING SUMMARY</div>
+  <h2 id="voucherHeading" data-i18n="voucherTitle">Your Booking Voucher</h2>
+  <p class="small" data-i18n="voucherDesc">Keep this voucher for your arrival. This is a demonstration booking confirmation.</p>
+  <div class="voucher-paper" id="voucherPaper"></div>
+  <div class="voucher-actions">
+   <button class="btn btn-primary" onclick="saveVoucherPNG()" data-i18n="savePNG">Save Voucher (PNG)</button>
+   <button class="btn btn-outline" onclick="shareVoucher()" data-i18n="shareVoucher">Share Voucher</button>
+   <button class="btn btn-gold" onclick="sendVoucherWhatsApp()" data-i18n="sendWhatsApp">Send Booking to WhatsApp</button>
+   <button class="btn btn-light" onclick="copyBookingSummary()" data-i18n="copySummary">Copy Booking Summary</button>
+  </div>
+  <p class="small" style="margin-top:12px;text-align:center" data-i18n="downloadHint">For Instagram/TikTok in-app browsers, copy your summary or open in Chrome/Safari for downloads.</p>
+ </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =====================================================
+   KOND​​IS POINT KIULU — EASY CONFIGURATION
+   ===================================================== */
+const WHATSAPP_NUMBER = '60138506188';
+const DEPOSIT = 100;
+const BOOKING_MODE = 'INSTANT_100'; // 'INSTANT_100' or 'HOLD_2HR'
+const ACCOUNT_NAME = 'Kondis Point Kiulu';
+const ACCOUNT_NUMBER = '0000 0000 0000'; // DEMO PLACEHOLDER
+const HALAL_CLAIM = true;
+const MAPS_QUERY = 'Kampung Kondis, Kiulu, 89250 Tamparuli, Sabah';
+
+/* =====================================================
+   TRANSLATIONS
+   ===================================================== */
+const translations = {
+en:{
+ sample:'SAMPLE DESIGN · UNOFFICIAL DEMO',bookNow:'Book Now',
+ heroBadge:'KIULU VALLEY · 50 MINS FROM KK',
+ heroTitle:'Find Your<br><em>River Escape.</em>',
+ heroDesc:'Slow down, breathe in the rainforest air and discover riverside living in the heart of Kiulu, Sabah.',
+ explore:'Explore Our Stays ↓',checkin:'Check-In Date',checkout:'Check-Out Date',
+ adults:'Adults',children:'Children',checkChalets:'Check Chalets →',
+ experience:'THE KIULU EXPERIENCE',facilitiesTitle:'Nature at your doorstep.',
+ facilitiesDesc:'A refreshing riverside retreat with everything you need for a memorable kampung escape.',
+ f1:'Private Kiulu River Access',f2:'White-Water Rafting & ATV Base',
+ f3:'Halal Kampung Kitchen & BBQ',f4:'Free Gated Parking',
+ f5:'Surau & Event Hall',f6:'Suspension Bridge Scenic Walk',
+ accommodation:'ACCOMMODATION',stayTitle:'Your own corner of Kiulu.',
+ stayDesc:'From intimate river escapes to spacious group retreats, find the stay that brings everyone together.',
+ allStays:'All Stays',coupleTab:'Couple Bamboo Chalets',
+ familyTab:'Family River Villas',groupTab:'Group Longhouse',
+ goodToKnow:'GOOD TO KNOW',rulesTitle:'A few things before you arrive.',
+ rulesDesc:'Everything you need to know for a comfortable and smooth stay at Kondis Point.',
+ ruleTime:'Check-In 2:00 PM · Check-Out 12:00 PM',
+ ruleTimeDesc:'Please plan your arrival and departure accordingly.',
+ ruleDeposit:'RM 100 refundable security deposit',
+ ruleDepositDesc:'Paid separately on arrival. Not included in online payment.',
+ ruleHalal:'Muslim-friendly grounds',ruleHalalDesc:'No pork or alcohol.',
+ ruleRoad:'Scenic sealed road access',
+ ruleRoadDesc:'Via Tamparuli–Kiulu road, approximately 50 minutes from Kota Kinabalu.',
+ googleMaps:'Open in Google Maps ↗',waze:'Open in Waze ↗',
+ beyondStay:'BEYOND YOUR STAY',adventureTitle:'A little more adventure.',
+ adventureDesc:'Make your Kiulu escape unforgettable with beginner-friendly river rafting, jungle ATV trails and relaxed riverside BBQ dinners.',
+ exploreAddons:'Explore Experiences →',
+ footerDesc:'A riverside escape in the heart of Kiulu, Sabah.',
+ address:'Kampung Kondis, Kiulu, 89250 Tamparuli, Sabah, Malaysia',
+ unofficial:'Unofficial demonstration only',reservation:'RESERVATION',
+ bookStay:'Book Your Stay',chooseStay:'Choose Your Stay',
+ selectChalet:'Chalet / Accommodation',chooseRate:'Choose Your Rate',
+ directRate:'Direct Saver · Best Price',
+ directDesc:'100% full payment. One free date reschedule if notified 7 days before check-in.',
+ flexRate:'Instant Priority / Flexible (+15%)',
+ flexDesc:'Priority confirmation. Free date change or cancellation up to 48 hours before check-in.',
+ yourDates:'Your Dates & Guests',experiences:'Enhance Your Stay',
+ guestDetails:'Guest Details',fullName:'Guest Full Name',
+ whatsappNumber:'WhatsApp Number',arrivalTime:'Estimated Arrival Time',
+ notes:'Special Requests / Notes',continuePayment:'Continue to Payment →',
+ paymentTitle:'Complete Your Payment',
+ paymentDesc:'Use the demo bank transfer details below. Always verify account information before making a real transfer.',
+ duitnow:'DUITNOW / BANK TRANSFER',copy:'COPY',
+ placeholderPayment:'Demo only — placeholder payment details',
+ fullPaymentNotice:'100% full stay payment required to lock dates (no partial deposits).',
+ holdExpires:'Your dates are held temporarily. Time remaining:',
+ uploadSlip:'Payment Slip Screenshot',
+ uploadTitle:'Upload your transfer screenshot',
+ uploadDesc:'Image files only: JPG, PNG or WebP.',remove:'Remove Image',
+ whatsappHelp:'Want to check chalet or rafting availability before transferring? <a href="#" onclick="chatAvailability(event)">Chat with us on WhatsApp</a>',
+ slipReminder:"WhatsApp can't attach images automatically. After tapping Send, please attach your payment slip screenshot in the chat.",
+ back:'← Back',generateVoucher:'Generate Official Booking Voucher',
+ confirmed:'BOOKING SUMMARY',voucherTitle:'Your Booking Voucher',
+ voucherDesc:'Keep this voucher for your arrival. This is a demonstration booking confirmation.',
+ savePNG:'Save Voucher (PNG)',shareVoucher:'Share Voucher',
+ sendWhatsApp:'Send Booking to WhatsApp',copySummary:'Copy Booking Summary',
+ downloadHint:'For Instagram/TikTok in-app browsers, copy your summary or open in Chrome/Safari for downloads.',
+ night:'night',nights:'nights',perNight:'/ night',pax:'pax',bed:'bed',beds:'beds',
+ breakfast:'Complimentary breakfast',bookThis:'Book This Stay',
+ feature1:'Private river-breeze balcony',feature2:'En-suite bathroom',
+ feature3:'Panoramic hill & river view',feature4:'Private bathroom',
+ feature5:'Private BBQ verandah',feature6:'Living hall',
+ feature7:'2 bathrooms',feature8:'For camps, reunions & team building',
+ capacity:'Capacity',max:'Maximum',freeBreakfast:'Breakfast included',
+ directSaver:'Direct Saver',flexible:'Instant Priority / Flexible',
+ roomTotal:'Room total',addonsTotal:'Add-ons total',
+ onlineTotal:'Amount to pay online',depositLine:'Payable on arrival (refundable)',
+ addRafting:'Kiulu White-Water Rafting',
+ raftDesc:'Grade I–II · Beginner friendly',
+ addAtv:'Jungle Quad-Bike / ATV Trail Ride',
+ atvDesc:'Jungle trail adventure',
+ addBbq:'Riverside Kampung BBQ Dinner Set',
+ bbqDesc:'Dinner experience',
+ addVan:'Return Van Transfer from Kota Kinabalu city hotel',
+ vanDesc:'Per van · Flat fee',
+ perPax:'Per pax',perVan:'Per van',guests:'guests',
+ nameRequired:'Please enter your full name.',
+ phoneRequired:'Please enter a valid Malaysian WhatsApp number.',
+ dateInvalid:'Please choose a valid date range. Check-out must be at least one night after check-in.',
+ datePast:'Check-in cannot be in the past.',
+ capacityError:'Guest total exceeds this accommodation capacity.',
+ adultError:'At least one adult is required.',
+ slipRequired:'Please upload your payment slip screenshot.',
+ slipOptional:'Payment slip is optional while the hold is active.',
+ imageError:'Please upload a JPG, PNG or WebP image under 8 MB.',
+ paymentReady:'Payment step ready. Please check your details.',
+ toastCopied:'Copied to clipboard!',toastSaved:'Voucher saved!',
+ toastShare:'Share unavailable. Booking summary copied.',
+ toastPng:'Please take a screenshot if the download does not work.',
+ voucherMissing:'No saved voucher was found.',
+ savedVoucher:'Saved Voucher',view:'· View',
+ bookingDate:'Booking date',stay:'Stay',rate:'Rate',dates:'Dates',
+ guest:'Guest',phone:'Phone',arrival:'Arrival',payment:'Online payment',
+ depositNote:'RM 100 refundable security deposit is payable separately on arrival.',
+ checkTimes:'Check-in: 2:00 PM · Check-out: 12:00 PM',
+ openMaps:'Google Maps',openWaze:'Waze',bookingId:'Booking ID',
+ holdExpired:'Your 2-hour hold has expired. Please return to Step 1 and review your dates.',
+ chatMessage:'Hello! I would like to check chalet or rafting availability at Kondis Point Kiulu.',
+ searchError:'Please choose valid dates.',
+ holdMessage:'Your temporary 2-hour hold is active.',
+ imageFailed:'Image unavailable',
+ childrenLabel:'Children',adultsLabel:'Adults',
+ copyHint:'Booking summary copied. You can paste it into Instagram or TikTok.',
+ noSlip:'No payment slip uploaded',stayRequired:'Please select a stay.',
+ voucherGenerated:'Your demo voucher has been generated.',
+ bookingNotOfficial:'DEMO BOOKING · NOT AN OFFICIAL CONFIRMATION',
+ paymentSlipLabel:'Payment slip uploaded',
+ amount:'Amount',totalGuests:'Total guests'
+},
+ms:{
+ sample:'REKAAN CONTOH · DEMO TIDAK RASMI',bookNow:'Tempah Sekarang',
+ heroBadge:'LEMBAH KIULU · 50 MINIT DARI KK',
+ heroTitle:'Temui<br><em>Keindahan Sungai.</em>',
+ heroDesc:'Berehat, nikmati udara hutan hujan dan rasai pengalaman penginapan tepi sungai di Kiulu, Sabah.',
+ explore:'Terokai Penginapan ↓',checkin:'Tarikh Daftar Masuk',checkout:'Tarikh Daftar Keluar',
+ adults:'Dewasa',children:'Kanak-kanak',checkChalets:'Semak Chalet →',
+ experience:'PENGALAMAN KIULU',facilitiesTitle:'Alam semula jadi di hadapan anda.',
+ facilitiesDesc:'Percutian tepi sungai yang menyegarkan dengan kemudahan untuk pengalaman kampung yang bermakna.',
+ f1:'Akses Persendirian Sungai Kiulu',f2:'Pusat Arung Jeram & ATV',
+ f3:'Dapur Kampung Halal & BBQ',f4:'Tempat Letak Kereta Berpagar Percuma',
+ f5:'Surau & Dewan Acara',f6:'Laluan Jambatan Gantung',
+ accommodation:'PENGINAPAN',stayTitle:'Ruang istimewa anda di Kiulu.',
+ stayDesc:'Daripada chalet romantik hingga penginapan berkumpulan, pilih ruang yang sesuai untuk semua.',
+ allStays:'Semua Penginapan',coupleTab:'Chalet Buluh Pasangan',
+ familyTab:'Villa Sungai Keluarga',groupTab:'Rumah Panjang Berkumpulan',
+ goodToKnow:'MAKLUMAT PENTING',rulesTitle:'Perkara sebelum ketibaan anda.',
+ rulesDesc:'Semua maklumat untuk penginapan yang selesa di Kondis Point.',
+ ruleTime:'Daftar Masuk 2:00 PM · Daftar Keluar 12:00 PM',
+ ruleTimeDesc:'Sila rancang waktu ketibaan dan pelepasan anda.',
+ ruleDeposit:'Deposit keselamatan RM 100 boleh dipulangkan',
+ ruleDepositDesc:'Dibayar berasingan semasa ketibaan. Tidak termasuk dalam bayaran dalam talian.',
+ ruleHalal:'Persekitaran mesra Muslim',ruleHalalDesc:'Tiada daging babi atau alkohol.',
+ ruleRoad:'Akses jalan berturap yang indah',
+ ruleRoadDesc:'Melalui jalan Tamparuli–Kiulu, kira-kira 50 minit dari Kota Kinabalu.',
+ googleMaps:'Buka Google Maps ↗',waze:'Buka Waze ↗',
+ beyondStay:'LEBIH DARIPADA PENGINAPAN',adventureTitle:'Tambahkan pengembaraan.',
+ adventureDesc:'Jadikan percutian Kiulu anda lebih istimewa dengan aktiviti arung jeram mesra pemula, ATV hutan dan makan malam BBQ tepi sungai.',
+ exploreAddons:'Terokai Aktiviti →',
+ footerDesc:'Percutian tepi sungai di tengah-tengah Kiulu, Sabah.',
+ address:'Kampung Kondis, Kiulu, 89250 Tamparuli, Sabah, Malaysia',
+ unofficial:'Demo tidak rasmi sahaja',reservation:'TEMPAHAN',
+ bookStay:'Tempah Penginapan',chooseStay:'Pilih Penginapan',
+ selectChalet:'Chalet / Penginapan',chooseRate:'Pilih Kadar',
+ directRate:'Direct Saver · Harga Terbaik',
+ directDesc:'Bayaran penuh 100%. Satu pertukaran tarikh percuma jika dimaklumkan 7 hari sebelum daftar masuk.',
+ flexRate:'Keutamaan Segera / Fleksibel (+15%)',
+ flexDesc:'Pengesahan keutamaan. Pertukaran tarikh atau pembatalan percuma sehingga 48 jam sebelum daftar masuk.',
+ yourDates:'Tarikh & Tetamu',experiences:'Tambah Pengalaman',
+ guestDetails:'Maklumat Tetamu',fullName:'Nama Penuh Tetamu',
+ whatsappNumber:'Nombor WhatsApp',arrivalTime:'Anggaran Waktu Ketibaan',
+ notes:'Permintaan Khas / Catatan',continuePayment:'Teruskan ke Pembayaran →',
+ paymentTitle:'Lengkapkan Pembayaran',
+ paymentDesc:'Gunakan maklumat pindahan bank demo di bawah. Sahkan maklumat akaun sebelum membuat pindahan sebenar.',
+ duitnow:'DUITNOW / PINDAHAN BANK',copy:'SALIN',
+ placeholderPayment:'Demo sahaja — maklumat pembayaran contoh',
+ fullPaymentNotice:'Bayaran penuh 100% diperlukan untuk mengunci tarikh (tiada deposit separa).',
+ holdExpires:'Tempoh pegangan sementara. Masa berbaki:',
+ uploadSlip:'Tangkapan Skrin Resit Pembayaran',
+ uploadTitle:'Muat naik tangkapan skrin pindahan',
+ uploadDesc:'Fail imej sahaja: JPG, PNG atau WebP.',remove:'Buang Imej',
+ whatsappHelp:'Ingin menyemak ketersediaan chalet atau arung jeram sebelum pindahan? <a href="#" onclick="chatAvailability(event)">Hubungi kami melalui WhatsApp</a>',
+ slipReminder:'WhatsApp tidak boleh melampirkan imej secara automatik. Selepas menekan Hantar, sila lampirkan tangkapan skrin resit pembayaran dalam sembang.',
+ back:'← Kembali',generateVoucher:'Jana Baucar Tempahan Rasmi',
+ confirmed:'RINGKASAN TEMPAHAN',voucherTitle:'Baucar Tempahan Anda',
+ voucherDesc:'Simpan baucar ini untuk ketibaan anda. Ini ialah pengesahan tempahan demo.',
+ savePNG:'Simpan Baucar (PNG)',shareVoucher:'Kongsi Baucar',
+ sendWhatsApp:'Hantar Tempahan ke WhatsApp',copySummary:'Salin Ringkasan Tempahan',
+ downloadHint:'Untuk pelayar Instagram/TikTok, salin ringkasan atau buka Chrome/Safari untuk muat turun.',
+ night:'malam',nights:'malam',perNight:'/ malam',pax:'orang',bed:'katil',beds:'katil',
+ breakfast:'Sarapan percuma',bookThis:'Tempah Penginapan Ini',
+ feature1:'Balkoni persendirian berangin sungai',feature2:'Bilik mandi en-suite',
+ feature3:'Pemandangan bukit dan sungai',feature4:'Bilik mandi persendirian',
+ feature5:'Serambi BBQ persendirian',feature6:'Ruang tamu',
+ feature7:'2 bilik mandi',feature8:'Untuk kem, perjumpaan & aktiviti pasukan',
+ capacity:'Kapasiti',max:'Maksimum',freeBreakfast:'Termasuk sarapan',
+ directSaver:'Direct Saver',flexible:'Keutamaan Segera / Fleksibel',
+ roomTotal:'Jumlah bilik',addonsTotal:'Jumlah aktiviti tambahan',
+ onlineTotal:'Jumlah bayaran dalam talian',depositLine:'Bayar semasa ketibaan (boleh dipulangkan)',
+ addRafting:'Arung Jeram Sungai Kiulu',
+ raftDesc:'Gred I–II · Mesra pemula',
+ addAtv:'Aktiviti ATV / Motosikal Kuad Hutan',
+ atvDesc:'Pengembaraan denai hutan',
+ addBbq:'Set Makan Malam BBQ Kampung Tepi Sungai',
+ bbqDesc:'Pengalaman makan malam',
+ addVan:'Van Pergi Balik dari Hotel Bandar Kota Kinabalu',
+ vanDesc:'Setiap van · Bayaran tetap',
+ perPax:'Setiap orang',perVan:'Setiap van',guests:'tetamu',
+ nameRequired:'Sila masukkan nama penuh anda.',
+ phoneRequired:'Sila masukkan nombor WhatsApp Malaysia yang sah.',
+ dateInvalid:'Sila pilih julat tarikh yang sah. Daftar keluar mesti sekurang-kurangnya satu malam selepas daftar masuk.',
+ datePast:'Tarikh daftar masuk tidak boleh pada masa lalu.',
+ capacityError:'Jumlah tetamu melebihi kapasiti penginapan.',
+ adultError:'Sekurang-kurangnya seorang dewasa diperlukan.',
+ slipRequired:'Sila muat naik tangkapan skrin resit pembayaran.',
+ slipOptional:'Resit pembayaran tidak wajib selagi tempoh pegangan aktif.',
+ imageError:'Sila muat naik imej JPG, PNG atau WebP di bawah 8 MB.',
+ paymentReady:'Langkah pembayaran sedia. Sila semak maklumat anda.',
+ toastCopied:'Berjaya disalin!',toastSaved:'Baucar disimpan!',
+ toastShare:'Perkongsian tidak tersedia. Ringkasan disalin.',
+ toastPng:'Sila ambil tangkapan skrin jika muat turun gagal.',
+ voucherMissing:'Tiada baucar tersimpan ditemui.',
+ savedVoucher:'Baucar Tersimpan',view:'· Lihat',
+ bookingDate:'Tarikh tempahan',stay:'Penginapan',rate:'Kadar',dates:'Tarikh',
+ guest:'Tetamu',phone:'Telefon',arrival:'Ketibaan',payment:'Bayaran dalam talian',
+ depositNote:'Deposit keselamatan RM 100 boleh dipulangkan dan perlu dibayar berasingan semasa ketibaan.',
+ checkTimes:'Daftar masuk: 2:00 PM · Daftar keluar: 12:00 PM',
+ openMaps:'Google Maps',openWaze:'Waze',bookingId:'ID Tempahan',
+ holdExpired:'Tempoh pegangan 2 jam telah tamat. Sila kembali ke Langkah 1.',
+ chatMessage:'Helo! Saya ingin menyemak ketersediaan chalet atau arung jeram di Kondis Point Kiulu.',
+ searchError:'Sila pilih tarikh yang sah.',
+ holdMessage:'Tempoh pegangan sementara 2 jam anda telah bermula.',
+ imageFailed:'Imej tidak tersedia',
+ childrenLabel:'Kanak-kanak',adultsLabel:'Dewasa',
+ copyHint:'Ringkasan tempahan disalin. Anda boleh menampalnya ke Instagram atau TikTok.',
+ noSlip:'Tiada resit pembayaran dimuat naik',stayRequired:'Sila pilih penginapan.',
+ voucherGenerated:'Baucar demo anda telah dijana.',
+ bookingNotOfficial:'TEMPAHAN DEMO · BUKAN PENGESAHAN RASMI',
+ paymentSlipLabel:'Resit pembayaran dimuat naik',
+ amount:'Jumlah',totalGuests:'Jumlah tetamu'
+},
+zh:{
+ sample:'示范设计 · 非官方网站',bookNow:'立即预订',
+ heroBadge:'基乌鲁山谷 · 距离亚庇约50分钟',
+ heroTitle:'寻找您的<br><em>河畔假期。</em>',
+ heroDesc:'放慢脚步，呼吸雨林清新空气，在沙巴基乌鲁体验宁静的河畔生活。',
+ explore:'探索住宿 ↓',checkin:'入住日期',checkout:'退房日期',
+ adults:'成人',children:'儿童',checkChalets:'查看住宿 →',
+ experience:'基乌鲁体验',facilitiesTitle:'大自然就在您的身边。',
+ facilitiesDesc:'清新的河畔度假体验，为您带来难忘的乡村假期。',
+ f1:'基乌鲁河私人通道',f2:'白水漂流及ATV基地',
+ f3:'清真乡村厨房及烧烤',f4:'免费门禁停车场',
+ f5:'祈祷室及活动大厅',f6:'吊桥风景步道',
+ accommodation:'住宿选择',stayTitle:'您在基乌鲁的专属空间。',
+ stayDesc:'从温馨河畔小屋到宽敞团体住宿，找到适合每个人的选择。',
+ allStays:'全部住宿',coupleTab:'双人竹屋',
+ familyTab:'家庭河畔别墅',groupTab:'团体长屋',
+ goodToKnow:'入住须知',rulesTitle:'抵达前请了解以下事项。',
+ rulesDesc:'让您在 Kondis Point 享受舒适住宿所需的重要信息。',
+ ruleTime:'入住时间 2:00 PM · 退房时间 12:00 PM',
+ ruleTimeDesc:'请妥善安排您的抵达及离开时间。',
+ ruleDeposit:'RM 100 可退还住宿押金',
+ ruleDepositDesc:'抵达时另外支付，不包含在网上付款中。',
+ ruleHalal:'穆斯林友善环境',ruleHalalDesc:'不提供猪肉及酒精饮品。',
+ ruleRoad:'风景优美的铺装道路',
+ ruleRoadDesc:'经 Tamparuli–Kiulu 公路，距离亚庇约50分钟。',
+ googleMaps:'打开 Google Maps ↗',waze:'打开 Waze ↗',
+ beyondStay:'住宿以外的体验',adventureTitle:'增添一点冒险乐趣。',
+ adventureDesc:'体验适合初学者的漂流、丛林ATV路线以及轻松的河畔烧烤晚餐。',
+ exploreAddons:'探索体验项目 →',
+ footerDesc:'沙巴基乌鲁中心的河畔度假胜地。',
+ address:'Kampung Kondis, Kiulu, 89250 Tamparuli, Sabah, Malaysia',
+ unofficial:'仅供非官方演示',reservation:'预订',
+ bookStay:'预订住宿',chooseStay:'选择住宿',
+ selectChalet:'木屋 / 住宿',chooseRate:'选择房价',
+ directRate:'Direct Saver · 最优惠价格',
+ directDesc:'100% 全额付款。入住前7天通知，可免费更改日期一次。',
+ flexRate:'即时优先 / 灵活方案 (+15%)',
+ flexDesc:'优先确认。入住前48小时可免费更改日期或取消。',
+ yourDates:'日期及住客',experiences:'添加体验项目',
+ guestDetails:'住客资料',fullName:'住客全名',
+ whatsappNumber:'WhatsApp 电话号码',arrivalTime:'预计抵达时间',
+ notes:'特别要求 / 备注',continuePayment:'继续付款 →',
+ paymentTitle:'完成付款',
+ paymentDesc:'以下为演示银行转账资料。实际转账前请务必核实账户信息。',
+ duitnow:'DUITNOW / 银行转账',copy:'复制',
+ placeholderPayment:'仅供演示 — 占位付款资料',
+ fullPaymentNotice:'须支付100%住宿全额费用才能锁定日期（不接受部分订金）。',
+ holdExpires:'您的日期暂时保留，剩余时间：',
+ uploadSlip:'付款收据截图',
+ uploadTitle:'上传转账截图',
+ uploadDesc:'仅限图片：JPG、PNG 或 WebP。',remove:'删除图片',
+ whatsappHelp:'转账前想确认住宿或漂流名额？ <a href="#" onclick="chatAvailability(event)">通过 WhatsApp 联系我们</a>',
+ slipReminder:'WhatsApp 无法自动附加图片。点击发送后，请在聊天中手动附上付款收据截图。',
+ back:'← 返回',generateVoucher:'生成正式预订凭证',
+ confirmed:'预订摘要',voucherTitle:'您的预订凭证',
+ voucherDesc:'请保存此凭证以便抵达时使用。这是演示预订确认。',
+ savePNG:'保存凭证 (PNG)',shareVoucher:'分享凭证',
+ sendWhatsApp:'通过 WhatsApp 发送预订',copySummary:'复制预订摘要',
+ downloadHint:'若使用 Instagram/TikTok 内置浏览器，请复制摘要或使用 Chrome/Safari 下载。',
+ night:'晚',nights:'晚',perNight:'/ 晚',pax:'人',bed:'张床',beds:'张床',
+ breakfast:'免费早餐',bookThis:'预订此住宿',
+ feature1:'私人河风阳台',feature2:'独立卫浴',
+ feature3:'全景山景与河景',feature4:'私人浴室',
+ feature5:'私人烧烤露台',feature6:'客厅',
+ feature7:'2间浴室',feature8:'适合营会、家庭聚会及团队活动',
+ capacity:'入住人数',max:'最多',freeBreakfast:'包含早餐',
+ directSaver:'Direct Saver',flexible:'即时优先 / 灵活方案',
+ roomTotal:'住宿总额',addonsTotal:'附加项目总额',
+ onlineTotal:'网上应付总额',depositLine:'抵达时支付（可退还）',
+ addRafting:'基乌鲁白水漂流',
+ raftDesc:'I–II级 · 适合初学者',
+ addAtv:'丛林四轮摩托 / ATV 越野',
+ atvDesc:'丛林路线体验',
+ addBbq:'河畔乡村烧烤晚餐套餐',
+ bbqDesc:'晚餐体验',
+ addVan:'亚庇市区酒店往返接送',
+ vanDesc:'每辆车 · 固定费用',
+ perPax:'每人',perVan:'每辆车',guests:'位住客',
+ nameRequired:'请输入您的全名。',
+ phoneRequired:'请输入有效的马来西亚 WhatsApp 电话号码。',
+ dateInvalid:'请选择有效日期。退房日期必须至少晚于入住日期一晚。',
+ datePast:'入住日期不能是过去的日期。',
+ capacityError:'住客总人数超过住宿容量。',
+ adultError:'至少需要一位成人。',
+ slipRequired:'请上传付款收据截图。',
+ slipOptional:'保留时间有效期间，可暂不上传收据。',
+ imageError:'请上传8MB以内的 JPG、PNG 或 WebP 图片。',
+ paymentReady:'付款步骤已准备好，请检查您的资料。',
+ toastCopied:'已复制！',toastSaved:'凭证已保存！',
+ toastShare:'无法分享，预订摘要已复制。',
+ toastPng:'如果无法下载，请直接截屏保存。',
+ voucherMissing:'找不到已保存的凭证。',
+ savedVoucher:'已保存凭证',view:'· 查看',
+ bookingDate:'预订日期',stay:'住宿',rate:'房价',dates:'日期',
+ guest:'住客',phone:'电话',arrival:'抵达时间',payment:'网上付款',
+ depositNote:'RM 100 可退还押金须在抵达时另外支付。',
+ checkTimes:'入住：2:00 PM · 退房：12:00 PM',
+ openMaps:'Google Maps',openWaze:'Waze',bookingId:'预订编号',
+ holdExpired:'两小时保留时间已结束，请返回第一步重新检查日期。',
+ chatMessage:'您好！我想查询 Kondis Point Kiulu 的住宿或漂流名额。',
+ searchError:'请选择有效日期。',
+ holdMessage:'您的临时两小时保留时间已开始。',
+ imageFailed:'图片无法显示',
+ childrenLabel:'儿童',adultsLabel:'成人',
+ copyHint:'预订摘要已复制，可粘贴至 Instagram 或 TikTok。',
+ noSlip:'未上传付款收据',stayRequired:'请选择住宿。',
+ voucherGenerated:'您的演示凭证已生成。',
+ bookingNotOfficial:'演示预订 · 非正式确认',
+ paymentSlipLabel:'已上传付款收据',
+ amount:'金额',totalGuests:'住客总人数'
+}
+};
+
+/* =====================================================
+   BUSINESS DATA
+   ===================================================== */
+const stays=[
+ {id:'bamboo',group:'couple',name:'Bamboo Riverbank Chalet',capacity:'2 pax',max:2,price:180,beds:'1 Queen Bed',image:'https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=1000&q=85',position:'center',tag:'RIVERFRONT',features:['feature1','feature2','breakfast'],en:'Complimentary breakfast'},
+ {id:'family',group:'family',name:'Kiulu Valley Family Chalet',capacity:'4 pax',max:4,price:320,beds:'2 Queen Beds',image:'https://images.unsplash.com/photo-1518732714860-b62714ce0c59?auto=format&fit=crop&w=1000&q=85',position:'center 42%',tag:'FAMILY FAVOURITE',features:['feature3','feature4','breakfast'],en:'Breakfast included'},
+ {id:'villa',group:'family',name:'Kondis Timber Family Villa',capacity:'6–8 pax',max:8,price:520,beds:'2 King Beds + 2 Singles',image:'https://images.unsplash.com/photo-1518732714860-b62714ce0c59?auto=format&fit=crop&w=1000&q=85',position:'center 75%',tag:'PRIVATE BBQ',features:['feature5','feature6','feature7','breakfast'],en:'Breakfast included'},
+ {id:'longhouse',group:'group',name:'Jungle Longhouse Group Suite',capacity:'10–14 pax',max:14,price:750,beds:'5 Queen/Single beds',image:null,position:'center',tag:'GROUP RETREAT',features:['feature8','breakfast'],en:'Breakfast included'}
+];
+
+const addons=[
+ {id:'rafting',key:'addRafting',desc:'raftDesc',price:95,type:'pax'},
+ {id:'atv',key:'addAtv',desc:'atvDesc',price:110,type:'pax'},
+ {id:'bbq',key:'addBbq',desc:'bbqDesc',price:45,type:'pax'},
+ {id:'van',key:'addVan',desc:'vanDesc',price:180,type:'van'}
+];
+
+let lang='en';
+let selectedStay='bamboo';
+let adults=2,children=0;
+let selectedAddons={};
+let addonPax={};
+let step=1;
+let slipFile=null,slipData='';
+let currentVoucher=null;
+let savedVoucher=null;
+let holdInterval=null,holdEnd=0;
+let previousFocus=null;
+let toastTimer=null;
+
+const $=id=>document.getElementById(id);
+const t=key=>translations[lang]?.[key]??translations.en[key]??key;
+const money=n=>'RM '+Math.round(n).toLocaleString('en-MY');
+const totalGuests=()=>adults+children;
+
+function getKLDate(date=new Date()){
+ return new Intl.DateTimeFormat('en-CA',{
+  timeZone:'Asia/Kuala_Lumpur',year:'numeric',month:'2-digit',day:'2-digit'
+ }).format(date);
+}
+function addDays(dateString,n){
+ const d=new Date(dateString+'T12:00:00');
+ d.setDate(d.getDate()+n);
+ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+function nightsBetween(a,b){
+ if(!a||!b)return 1;
+ return Math.max(1,Math.round((new Date(b+'T12:00:00')-new Date(a+'T12:00:00'))/86400000));
+}
+function formatDate(d){
+ if(!d)return '—';
+ return new Date(d+'T12:00:00').toLocaleDateString(
+  lang==='zh'?'zh-CN':lang==='ms'?'ms-MY':'en-MY',
+  {day:'numeric',month:'short',year:'numeric'}
+ );
+}
+function getStay(){return stays.find(s=>s.id===selectedStay)||stays[0]}
+function currentRate(){return document.querySelector('input[name="rate"]:checked')?.value||'direct'}
+function nightlyRate(){
+ const base=getStay().price;
+ return currentRate()==='flex'?Math.round(base*1.15):base;
+}
+function getDates(){
+ return {in:$('bookingIn').value,out:$('bookingOut').value};
+}
+function selectedAddonTotal(){
+ return addons.reduce((sum,a)=>{
+  if(!selectedAddons[a.id])return sum;
+  return sum+a.price*(a.type==='pax'?(addonPax[a.id]||totalGuests()):1);
+ },0);
+}
+function priceData(){
+ const nights=nightsBetween($('bookingIn').value,$('bookingOut').value);
+ const room=nightlyRate()*nights;
+ const extras=selectedAddonTotal();
+ return {nights,room,extras,total:room+extras,deposit:DEPOSIT};
+}
+
+/* =====================================================
+   LOCAL STORAGE SAFETY
+   ===================================================== */
+function storageGet(key){
+ try{return localStorage.getItem(key)}catch(e){return null}
+}
+function storageSet(key,value){
+ try{localStorage.setItem(key,value);return true}catch(e){return false}
+}
+function storageRemove(key){
+ try{localStorage.removeItem(key)}catch(e){}
+}
+function loadSavedVoucher(){
+ try{
+  const data=localStorage.getItem('kpk_voucher');
+  savedVoucher=data?JSON.parse(data):null;
+ }catch(e){savedVoucher=null}
+ updateSavedVoucherButton();
+}
+function updateSavedVoucherButton(){
+ const btn=$('savedVoucherBtn');
+ if(savedVoucher&&savedVoucher.id){
+  btn.style.display='block';
+  btn.textContent=`${t('savedVoucher')} ${savedVoucher.id} ${t('view')}`;
+ }else btn.style.display='none';
+}
+
+/* =====================================================
+   LANGUAGE
+   ===================================================== */
+function setLanguage(newLang){
+ lang=translations[newLang]?newLang:'en';
+ try{localStorage.setItem('kpk_language',lang)}catch(e){}
+ document.documentElement.lang=lang==='ms'?'ms':lang==='zh'?'zh-CN':'en';
+ document.querySelectorAll('[data-i18n]').forEach(el=>{
+  const key=el.dataset.i18n;
+  if(translations[lang][key]!==undefined)el.innerHTML=translations[lang][key];
+ });
+ document.querySelectorAll('[data-i18n-html]').forEach(el=>{
+  const key=el.dataset.i18nHtml;
+  el.innerHTML=t(key);
+ });
+ document.querySelectorAll('[data-lang]').forEach(btn=>{
+  btn.classList.toggle('active',btn.dataset.lang===lang);
+ });
+ renderStays();
+ renderStayOptions();
+ renderAddons();
+ updateSummary();
+ updateSavedVoucherButton();
+ updateStepLabels();
+ if(currentVoucher)renderVoucher(currentVoucher);
+}
+document.querySelectorAll('[data-lang]').forEach(btn=>{
+ btn.addEventListener('click',()=>setLanguage(btn.dataset.lang));
+});
+
+/* =====================================================
+   IMAGE FALLBACK
+   ===================================================== */
+document.addEventListener('error',e=>{
+ if(e.target.tagName==='IMG'){
+  e.target.style.opacity='0';
+  e.target.parentElement.style.background='linear-gradient(135deg,#1d5038,#a7b995)';
+  e.target.alt=e.target.alt||t('imageFailed');
+ }
+},true);
+
+/* =====================================================
+   STAY CARDS
+   ===================================================== */
+function renderStays(filter='all'){
+ const grid=$('stayGrid');
+ const visible=stays.filter(s=>filter==='all'||s.group===filter);
+ grid.innerHTML=visible.map(s=>`
+  <article class="stay-card reveal">
+   <div class="stay-image" style="background:linear-gradient(135deg,#245c40,#afc49e)">
+    ${s.image?`<img src="${s.image}" alt="${s.name} accommodation surrounded by nature" loading="lazy" style="object-position:${s.position}">`:`<div style="height:100%;display:grid;place-items:center;color:white;text-align:center;padding:20px"><svg width="90" height="90" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 65 50 25 90 65M18 58V83H82V58M35 83V62H65V83M12 47H88M25 45V28H75V45M35 29V17M50 29V12M65 29V17"/></svg><h3 style="font-size:24px;margin-top:12px">Jungle Longhouse</h3><small>KIULU GROUP RETREAT</small></div>`}
+    <span class="stay-tag">${s.tag}</span>
+   </div>
+   <div class="stay-body">
+    <div class="capacity">${t('capacity')}: ${s.capacity}</div>
+    <h3>${s.name}</h3>
+    <p class="small">${s.beds}</p>
+    <div class="features">
+     ${s.features.map(f=>`<div class="feature">${f==='breakfast'?t('breakfast'):t(f)}</div>`).join('')}
+    </div>
+    <div class="price-row">
+     <div><div class="price">${money(s.price)}<small>${t('perNight')}</small></div><div class="small">${t('directSaver')}</div></div>
+     <button class="btn btn-primary" onclick="bookStay('${s.id}')" data-i18n="bookThis">${t('bookThis')}</button>
+    </div>
+   </div>
+  </article>`).join('');
+ observeReveals();
+}
+document.querySelectorAll('.tab').forEach(tab=>{
+ tab.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected','false'));
+  tab.setAttribute('aria-selected','true');
+  renderStays(tab.dataset.filter);
+ });
+});
+
+/* =====================================================
+   FORM AND ADD-ONS
+   ===================================================== */
+function renderStayOptions(){
+ $('bookingStay').innerHTML=stays.map(s=>
+  `<option value="${s.id}">${s.name} · ${s.capacity} · ${money(s.price)}/night</option>`
+ ).join('');
+ $('bookingStay').value=selectedStay;
+ updateCapacity();
+}
+function renderAddons(){
+ $('addonList').innerHTML=addons.map(a=>`
+  <div class="addon-card">
+   <input type="checkbox" id="addon_${a.id}" ${selectedAddons[a.id]?'checked':''} onchange="toggleAddon('${a.id}',this.checked)">
+   <div class="addon-info">
+    <strong>${t(a.key)}</strong>
+    <small>${t(a.desc)}</small>
+    <div class="addon-bottom">
+     <strong style="color:var(--green)">${money(a.price)} / ${t(a.type==='pax'?'perPax':'perVan')}</strong>
+     ${a.type==='pax'?`<div class="pax-control"><span>${t('pax')}:</span><input type="number" min="1" max="${Math.max(1,totalGuests())}" value="${addonPax[a.id]||totalGuests()}" onchange="setAddonPax('${a.id}',this.value)" aria-label="${t(a.key)} ${t('pax')}"></div>`:''}
+    </div>
+   </div>
+  </div>`).join('');
+}
+function toggleAddon(id,checked){
+ selectedAddons[id]=checked;
+ if(checked&&!addonPax[id])addonPax[id]=totalGuests();
+ updateSummary();
+}
+function setAddonPax(id,value){
+ addonPax[id]=Math.max(1,Math.min(totalGuests(),Number(value)||1));
+ updateSummary();
+}
+function changeGuest(type,delta){
+ if(type==='adults')adults=Math.max(1,adults+delta);
+ else children=Math.max(0,children+delta);
+ const max=getStay().max;
+ if(totalGuests()>max){
+  if(type==='adults')adults=max-children;
+  else children=max-adults;
+ }
+ adults=Math.max(1,adults);
+ $('adultCount').textContent=adults;
+ $('childCount').textContent=children;
+ addons.forEach(a=>{if(a.type==='pax'&&selectedAddons[a.id])addonPax[a.id]=Math.min(totalGuests(),addonPax[a.id]||totalGuests())});
+ renderAddons();
+ updateCapacity();
+ updateSummary();
+}
+function updateCapacity(){
+ const s=getStay();
+ $('capacityHint').textContent=`${t('capacity')}: ${s.capacity} · ${t('max')}: ${s.max}`;
+}
+$('bookingStay').addEventListener('change',e=>{
+ selectedStay=e.target.value;
+ const max=getStay().max;
+ if(totalGuests()>max){adults=Math.min(adults,max);children=0}
+ $('adultCount').textContent=adults;
+ $('childCount').textContent=children;
+ renderAddons();updateCapacity();updateSummary();
+});
+document.querySelectorAll('input[name="rate"]').forEach(r=>{
+ r.addEventListener('change',()=>{
+  $('directCard').classList.toggle('selected',currentRate()==='direct');
+  $('flexCard').classList.toggle('selected',currentRate()==='flex');
+  updateSummary();
+ });
+});
+
+/* =====================================================
+   PRICE SUMMARY
+   ===================================================== */
+function summaryHTML(){
+ const p=priceData();
+ const nightsText=p.nights===1?t('night'):t('nights');
+ return `
+  <div class="summary-row"><span>${t('stay')}</span><strong>${getStay().name}</strong></div>
+  <div class="summary-row"><span>${t('rate')}</span><strong>${money(nightlyRate())} ${t('perNight')}</strong></div>
+  <div class="summary-row"><span>${t('roomTotal')} (${p.nights} ${nightsText})</span><strong>${money(p.room)}</strong></div>
+  <div class="summary-row"><span>${t('addonsTotal')}</span><strong>${money(p.extras)}</strong></div>
+  <div class="summary-row total"><span>${t('onlineTotal')}</span><strong>${money(p.total)}</strong></div>
+  <div class="summary-row deposit"><span>${t('depositLine')}</span><strong>${money(DEPOSIT)}</strong></div>
+  <div class="small" style="margin-top:8px">${t('depositNote')}</div>`;
+}
+function updateSummary(){
+ if(!$('bookingIn'))return;
+ $('summary1').innerHTML=summaryHTML();
+ $('summary2').innerHTML=summaryHTML();
+ const n=nightsBetween($('bookingIn').value,$('bookingOut').value);
+ $('nightLabel').textContent=`${n} ${n===1?t('night'):t('nights')}`;
+ if($('generateBtn'))$('generateBtn').disabled=BOOKING_MODE==='INSTANT_100'&&!slipFile;
+}
+$('bookingIn').addEventListener('change',()=>{
+ const min=addDays($('bookingIn').value||getKLDate(),1);
+ $('bookingOut').min=min;
+ if(!$('bookingOut').value||$('bookingOut').value<min)$('bookingOut').value=min;
+ updateSummary();
+});
+$('bookingOut').addEventListener('change',updateSummary);
+
+/* =====================================================
+   BOOKING DRAWER
+   ===================================================== */
+function openDrawer(stayId=null,dates=null,guestData=null){
+ previousFocus=document.activeElement;
+ if(stayId)selectedStay=stayId;
+ renderStayOptions();
+ if(dates){
+  $('bookingIn').value=dates.in;
+  $('bookingOut').value=dates.out;
+ }
+ if(guestData){
+  adults=guestData.adults;
+  children=guestData.children;
+ }
+ $('adultCount').textContent=adults;
+ $('childCount').textContent=children;
+ $('bookingStay').value=selectedStay;
+ $('bookingOut').min=addDays($('bookingIn').value,1);
+ $('guestPhone').value=storageGet('kpk_phone')||$('guestPhone').value;
+ renderAddons();
+ updateCapacity();updateSummary();
+ step=1;showStep(1);
+ $('drawerBackdrop').classList.add('open');
+ $('bookingDrawer').classList.add('open');
+ $('bookingDrawer').setAttribute('aria-hidden','false');
+ document.body.style.overflow='hidden';
+ setTimeout(()=>$('bookingStay').focus(),250);
+}
+function bookStay(id){openDrawer(id)}
+function closeDrawer(){
+ $('drawerBackdrop').classList.remove('open');
+ $('bookingDrawer').classList.remove('open');
+ $('bookingDrawer').setAttribute('aria-hidden','true');
+ document.body.style.overflow='';
+ stopHoldTimer();
+ if(previousFocus&&previousFocus.focus)previousFocus.focus();
+}
+function showStep(n){
+ step=n;
+ $('step1').hidden=n!==1;
+ $('step2').hidden=n!==2;
+ $('step1Footer').hidden=n!==1;
+ $('step2Footer').hidden=n!==2;
+ $('stepDot1').className='step-dot '+(n===1?'active':'done');
+ $('stepDot2').className='step-dot '+(n===2?'active':'');
+ $('drawerScroll').scrollTop=0;
+ updateSummary();
+}
+function updateStepLabels(){}
+function clearErrors(){
+ ['stayError','dateError','nameError','phoneError','formError','slipError'].forEach(id=>$(id).textContent='');
+}
+function validateStep1(){
+ clearErrors();
+ let ok=true;
+ if(!selectedStay){$('stayError').textContent=t('stayRequired');ok=false}
+ const {in:checkin,out:checkout}=getDates();
+ if(checkin<getKLDate()){
+  $('dateError').textContent=t('datePast');ok=false;
+ }else if(!checkin||!checkout||checkout<=checkin){
+  $('dateError').textContent=t('dateInvalid');ok=false;
+ }
+ if(adults<1){$('formError').textContent=t('adultError');ok=false}
+ if(totalGuests()>getStay().max){
+  $('formError').textContent=t('capacityError');ok=false;
+ }
+ const name=$('guestName').value.trim();
+ if(name.length<2){$('nameError').textContent=t('nameRequired');ok=false}
+ const phone=$('guestPhone').value.replace(/[\s()-]/g,'');
+ if(!/^(?:\+?60|0)1[0-9]{7,9}$/.test(phone)){
+  $('phoneError').textContent=t('phoneRequired');ok=false;
+ }
+ return ok;
+}
+function continuePayment(){
+ if(!validateStep1())return;
+ storageSet('kpk_phone',$('guestPhone').value.trim());
+ showStep(2);
+ if(BOOKING_MODE==='HOLD_2HR')startHoldTimer();
+ $('generateBtn').disabled=BOOKING_MODE==='INSTANT_100'&&!slipFile;
+ showToast(t('paymentReady'));
+}
+function backToDetails(){stopHoldTimer();showStep(1)}
+
+/* =====================================================
+   PAYMENT DETAILS / FILE UPLOAD
+   ===================================================== */
+$('accountNameDisplay').textContent=ACCOUNT_NAME;
+$('accountNumberDisplay').textContent=ACCOUNT_NUMBER;
+async function copyText(text){
+ try{
+  await navigator.clipboard.writeText(text);
+ }catch(e){
+  const area=document.createElement('textarea');
+  area.value=text;document.body.appendChild(area);
+  area.select();document.execCommand('copy');area.remove();
+ }
+ showToast(t('toastCopied'));
+}
+function copyAccount(){copyText(ACCOUNT_NUMBER)}
+$('paymentSlip').addEventListener('change',e=>{
+ const file=e.target.files?.[0];
+ if(!file)return;
+ if(!/^image\/(jpeg|png|webp)$/.test(file.type)||file.size>8*1024*1024){
+  $('slipError').textContent=t('imageError');
+  e.target.value='';return;
+ }
+ slipFile=file;
+ const reader=new FileReader();
+ reader.onload=()=>{
+  slipData=reader.result;
+  $('slipPreview').src=slipData;
+  $('slipPreview').hidden=false;
+  $('removeSlip').hidden=false;
+  $('slipError').textContent='';
+  updateSummary();
+ };
+ reader.readAsDataURL(file);
+});
+function removeSlip(){
+ slipFile=null;slipData='';
+ $('paymentSlip').value='';
+ $('slipPreview').src='';
+ $('slipPreview').hidden=true;
+ $('removeSlip').hidden=true;
+ updateSummary();
+}
+
+/* =====================================================
+   HOLD TIMER
+   ===================================================== */
+function startHoldTimer(){
+ if(!holdEnd)holdEnd=Date.now()+2*60*60*1000;
+ $('holdTimerBox').hidden=false;
+ clearInterval(holdInterval);
+ updateTimer();
+ holdInterval=setInterval(updateTimer,1000);
+}
+function stopHoldTimer(){
+ clearInterval(holdInterval);holdInterval=null;
+}
+function updateTimer(){
+ const left=Math.max(0,holdEnd-Date.now());
+ const h=Math.floor(left/3600000);
+ const m=Math.floor(left%3600000/60000);
+ const s=Math.floor(left%60000/1000);
+ $('holdTimer').textContent=[h,m,s].map(v=>String(v).padStart(2,'0')).join(':');
+ if(left<=0){
+  stopHoldTimer();
+  $('holdTimerBox').hidden=true;
+  showToast(t('holdExpired'));
+  showStep(1);
+  holdEnd=0;
+ }
+}
+function validatePayment(){
+ clearErrors();
+ if(BOOKING_MODE==='INSTANT_100'&&!slipFile){
+  $('slipError').textContent=t('slipRequired');return false;
+ }
+ if(BOOKING_MODE==='HOLD_2HR'&&holdEnd&&Date.now()>=holdEnd){
+  showToast(t('holdExpired'));showStep(1);return false;
+ }
+ return true;
+}
+
+/* =====================================================
+   WHATSAPP
+   ===================================================== */
+function openWhatsApp(message){
+ const url=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+ window.open(url,'_blank','noopener');
+}
+function chatAvailability(event){
+ if(event)event.preventDefault();
+ const msg=t('chatMessage')+' '+$('bookingIn').value+' – '+$('bookingOut').value;
+ openWhatsApp(msg);
+}
+function sendVoucherWhatsApp(){
+ if(!currentVoucher)return;
+ openWhatsApp(buildBookingSummary(currentVoucher));
+}
+
+/* =====================================================
+   E-VOUCHER
+   ===================================================== */
+function makeBookingId(){
+ const date=getKLDate().replace(/-/g,'');
+ const chars='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+ let suffix='';
+ for(let i=0;i<4;i++)suffix+=chars[Math.floor(Math.random()*chars.length)];
+ return `KPK-${date}-${suffix}`;
+}
+function buildVoucherData(){
+ const p=priceData();
+ const chosen=addons.filter(a=>selectedAddons[a.id]).map(a=>({
+  id:a.id,name:t(a.key),quantity:a.type==='pax'?(addonPax[a.id]||totalGuests()):1,
+  type:a.type,price:a.price,
+  total:a.price*(a.type==='pax'?(addonPax[a.id]||totalGuests()):1)
+ }));
+ return {
+  id:makeBookingId(),bookingDate:getKLDate(),
+  stay:getStay().name,stayId:selectedStay,capacity:getStay().capacity,
+  rate:currentRate()==='flex'?t('flexible'):t('directSaver'),
+  dates:getDates(),nights:p.nights,adults,children,
+  guest:$('guestName').value.trim(),phone:$('guestPhone').value.trim(),
+  arrival:$('arrivalTime').value,notes:$('guestNotes').value.trim(),
+  addons:chosen,room:p.room,extras:p.extras,total:p.total,deposit:DEPOSIT,
+  slipName:slipFile?slipFile.name:'',
+  maps:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`,
+  waze:`https://waze.com/ul?q=${encodeURIComponent(MAPS_QUERY)}&navigate=yes`,
+  mode:BOOKING_MODE
+ };
+}
+function generateVoucher(){
+ if(!validatePayment())return;
+ currentVoucher=buildVoucherData();
+ savedVoucher=currentVoucher;
+ storageSet('kpk_voucher',JSON.stringify(currentVoucher));
+ updateSavedVoucherButton();
+ renderVoucher(currentVoucher);
+ closeDrawer();
+ $('voucherModal').classList.add('open');
+ document.querySelector('#voucherModal .close-btn').focus();
+ showToast(t('voucherGenerated'));
+}
+function reopenSavedVoucher(){
+ if(!savedVoucher){showToast(t('voucherMissing'));return}
+ currentVoucher=savedVoucher;
+ renderVoucher(currentVoucher);
+ $('voucherModal').classList.add('open');
+}
+function closeVoucher(){
+ $('voucherModal').classList.remove('open');
+}
+function renderVoucher(v){
+ const addonRows=v.addons.length?v.addons.map(a=>
+  `<div class="voucher-row"><span>${a.name} × ${a.quantity} ${a.type==='pax'?t('pax'):t('perVan')}</span><strong>${money(a.total)}</strong></div>`
+ ).join(''):`<div class="voucher-row"><span>—</span><strong>${money(0)}</strong></div>`;
+ $('voucherPaper').innerHTML=`
+  <div style="text-align:center">
+   <div class="brand-name" style="font-size:21px">Kondis Point Kiulu</div>
+   <div class="small">${t('bookingNotOfficial')}</div>
+   <div class="voucher-id">${t('bookingId')}: ${v.id}</div>
+  </div>
+  <h3>${v.stay}</h3>
+  <div class="voucher-row"><span>${t('bookingDate')}</span><strong>${formatDate(v.bookingDate)}</strong></div>
+  <div class="voucher-row"><span>${t('rate')}</span><strong>${v.rate}</strong></div>
+  <div class="voucher-row"><span>${t('dates')}</span><strong>${formatDate(v.dates.in)} – ${formatDate(v.dates.out)}</strong></div>
+  <div class="voucher-row"><span>${t('night')}</span><strong>${v.nights}</strong></div>
+  <div class="voucher-row"><span>${t('totalGuests')}</span><strong>${v.adults} ${t('adultsLabel')} + ${v.children} ${t('childrenLabel')}</strong></div>
+  <div class="voucher-row"><span>${t('guest')}</span><strong>${escapeHTML(v.guest)}</strong></div>
+  <div class="voucher-row"><span>${t('phone')}</span><strong>${escapeHTML(v.phone)}</strong></div>
+  <div class="voucher-row"><span>${t('arrival')}</span><strong>${escapeHTML(v.arrival)}</strong></div>
+  <h4 style="margin-top:16px;font-family:inherit;font-size:12px">${t('experiences')}</h4>
+  ${addonRows}
+  <div class="voucher-row"><span>${t('roomTotal')}</span><strong>${money(v.room)}</strong></div>
+  <div class="voucher-row"><span>${t('addonsTotal')}</span><strong>${money(v.extras)}</strong></div>
+  <div class="voucher-row" style="font-weight:900;font-size:14px"><span>${t('onlineTotal')}</span><strong>${money(v.total)}</strong></div>
+  <div class="voucher-row" style="color:var(--green)"><span>${t('depositLine')}</span><strong>${money(v.deposit)}</strong></div>
+  <p class="small" style="margin-top:13px">${t('depositNote')}</p>
+  <p class="small">${t('checkTimes')}</p>
+  <p class="small">${t('address')}</p>
+  <div style="display:flex;gap:13px;flex-wrap:wrap;margin-top:12px">
+   <a href="${v.maps}" target="_blank" rel="noopener">${t('openMaps')} ↗</a>
+   <a href="${v.waze}" target="_blank" rel="noopener">${t('openWaze')} ↗</a>
+  </div>
+  <p class="small" style="text-align:center;margin-top:18px">${t('bookingNotOfficial')}</p>`;
+}
+function escapeHTML(str){
+ return String(str??'').replace(/[&<>"']/g,c=>({
+  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+ }[c]));
+}
+function buildBookingSummary(v){
+ return [
+  'KONDIS POINT KIULU — DEMO BOOKING',
+  `Booking ID: ${v.id}`,
+  `Stay: ${v.stay}`,
+  `Rate: ${v.rate}`,
+  `Dates: ${v.dates.in} to ${v.dates.out} (${v.nights} nights)`,
+  `Guests: ${v.adults} adults, ${v.children} children`,
+  `Guest: ${v.guest}`,
+  `WhatsApp: ${v.phone}`,
+  `Arrival: ${v.arrival}`,
+  `Add-ons: ${v.addons.map(a=>a.name+' x '+a.quantity).join(', ')||'None'}`,
+  `Room total: ${money(v.room)}`,
+  `Add-ons: ${money(v.extras)}`,
+  `Online total: ${money(v.total)}`,
+  `Refundable arrival deposit: ${money(v.deposit)}`,
+  'Check-in: 2:00 PM | Check-out: 12:00 PM',
+  `Maps: ${v.maps}`,
+  `Waze: ${v.waze}`,
+  'DEMO ONLY — NOT AN OFFICIAL BOOKING CONFIRMATION'
+ ].join('\n');
+}
+async function saveVoucherPNG(){
+ if(!currentVoucher)return;
+ try{
+  if(!window.html2canvas){
+   await loadHtml2Canvas();
+  }
+  const canvas=await html2canvas($('voucherPaper'),{
+   scale:2,backgroundColor:'#ffffff',useCORS:true,logging:false
+  });
+  const a=document.createElement('a');
+  a.download=`KPK-${currentVoucher.id}.png`;
+  a.href=canvas.toDataURL('image/png');
+  a.click();
+ }catch(e){
+  showToast(t('toastPng'));
+ }
+}
+function loadHtml2Canvas(){
+ return new Promise((resolve,reject)=>{
+  if(window.html2canvas){resolve();return}
+  const script=document.createElement('script');
+  script.src='https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+  script.onload=resolve;
+  script.onerror=reject;
+  document.head.appendChild(script);
+ });
+}
+async function shareVoucher(){
+ if(!currentVoucher)return;
+ const text=buildBookingSummary(currentVoucher);
+ try{
+  if(navigator.share){
+   await navigator.share({title:'Kondis Point Kiulu Booking',text});
+  }else{
+   await copyText(text);
+   showToast(t('toastShare'));
+  }
+ }catch(e){
+  if(e.name!=='AbortError'){
+   await copyText(text);
+   showToast(t('toastShare'));
+  }
+ }
+}
+async function copyBookingSummary(){
+ if(!currentVoucher)return;
+ await copyText(buildBookingSummary(currentVoucher));
+ showToast(t('copyHint'));
+}
+
+/* =====================================================
+   QUICK SEARCH
+   ===================================================== */
+function initialiseDates(){
+ const tomorrow=addDays(getKLDate(),1);
+ const next=addDays(tomorrow,1);
+ ['quickIn','bookingIn'].forEach(id=>{
+  $(id).min=getKLDate();
+  $(id).value=tomorrow;
+ });
+ ['quickOut','bookingOut'].forEach(id=>{
+  $(id).min=next;
+  $(id).value=next;
+ });
+}
+$('quickIn').addEventListener('change',()=>{
+ $('quickOut').min=addDays($('quickIn').value,1);
+ if($('quickOut').value< $('quickOut').min)$('quickOut').value=$('quickOut').min;
+});
+$('quickSearch').addEventListener('submit',e=>{
+ e.preventDefault();
+ const checkin=$('quickIn').value,checkout=$('quickOut').value;
+ if(!checkin||!checkout||checkin<getKLDate()||checkout<=checkin){
+  showToast(t('searchError'));return;
+ }
+ adults=Number($('quickAdults').value);
+ children=Number($('quickChildren').value);
+ const guestData={adults,children};
+ document.querySelector('.tab[data-filter="all"]').click();
+ document.querySelector('#stays').scrollIntoView({behavior:'smooth'});
+ openDrawer(null,{in:checkin,out:checkout},guestData);
+});
+
+/* =====================================================
+   MAP LINKS
+   ===================================================== */
+const encodedMap=encodeURIComponent(MAPS_QUERY);
+$('mapsLink').href=`https://www.google.com/maps/search/?api=1&query=${encodedMap}`;
+$('wazeLink').href=`https://waze.com/ul?q=${encodedMap}&navigate=yes`;
+
+/* =====================================================
+   TOAST
+   ===================================================== */
+function showToast(message){
+ const el=$('toast');
+ el.textContent=message;
+ el.classList.add('show');
+ clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>el.classList.remove('show'),3000);
+}
+
+/* =====================================================
+   SCROLL REVEAL
+   ===================================================== */
+function observeReveals(){
+ const elements=document.querySelectorAll('.reveal:not(.visible)');
+ if(!('IntersectionObserver'in window)){
+  elements.forEach(e=>e.classList.add('visible'));return;
+ }
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+   }
+  });
+ },{threshold:.08});
+ elements.forEach(e=>observer.observe(e));
+}
+
+/* =====================================================
+   KEYBOARD / ACCESSIBILITY
+   ===================================================== */
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){
+  if($('voucherModal').classList.contains('open'))closeVoucher();
+  else if($('bookingDrawer').classList.contains('open'))closeDrawer();
+ }
+ if(e.key==='Tab'&&$('bookingDrawer').classList.contains('open')){
+  const drawer=$('bookingDrawer');
+  const focusables=[...drawer.querySelectorAll('button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),a[href]')]
+   .filter(el=>!el.closest('[hidden]')&&el.offsetParent!==null);
+  if(!focusables.length)return;
+  const first=focusables[0],last=focusables[focusables.length-1];
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+ }
+});
+$('voucherModal').addEventListener('click',e=>{
+ if(e.target===$('voucherModal'))closeVoucher();
+});
+
+/* =====================================================
+   SCROLL TO TOP — INSTANT RESTORATION
+   ===================================================== */
+try{history.scrollRestoration='manual'}catch(e){}
+function forceTop(){
+ const old=document.documentElement.style.scrollBehavior;
+ document.documentElement.style.scrollBehavior='auto';
+ window.scrollTo(0,0);
+ if(location.hash){
+  try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+ }
+ setTimeout(()=>{
+  window.scrollTo(0,0);
+  document.documentElement.style.scrollBehavior=old;
+ },100);
+}
+window.addEventListener('pageshow',forceTop);
+document.addEventListener('DOMContentLoaded',forceTop);
+window.addEventListener('load',forceTop);
+
+/* =====================================================
+   INITIALISE
+   ===================================================== */
+document.addEventListener('DOMContentLoaded',()=>{
+ $('year').textContent=new Date().getFullYear();
+ initialiseDates();
+ const preferred=storageGet('kpk_language');
+ if(preferred&&translations[preferred])lang=preferred;
+ renderStays();
+ renderStayOptions();
+ renderAddons();
+ setLanguage(lang);
+ loadSavedVoucher();
+ observeReveals();
+ if(!HALAL_CLAIM){
+  document.querySelectorAll('.halal-rule').forEach(el=>el.remove());
+  const halalFacility=document.querySelector('[data-i18n="f3"]');
+  if(halalFacility)halalFacility.textContent=translations[lang].f3.replace('Halal ','').replace('Halal ','');
+ }
+ if(BOOKING_MODE==='HOLD_2HR'){
+  $('generateBtn').textContent=t('generateVoucher');
+ }
+ $('bookingPhone')?.addEventListener('change',()=>{});
+});
+</script>
+</body>
+</html>
